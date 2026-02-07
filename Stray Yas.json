@@ -1,0 +1,5506 @@
+{
+  "blocks": {
+    "languageVersion": 0,
+    "blocks": [
+      {
+        "type": "start",
+        "id": "hP1(8=@A.+kG[L4(yPaZ",
+        "x": 10,
+        "y": 6013,
+        "inputs": {
+          "DO": {
+            "block": {
+              "type": "set_sky_color",
+              "id": "LvX7C$m$;68`G_Qvq=pL",
+              "inputs": {
+                "COLOR": {
+                  "shadow": {
+                    "type": "colour",
+                    "id": "Mlh8zzfY)p3!M2.q:a(8",
+                    "fields": {
+                      "COLOR": "#ffffff"
+                    }
+                  }
+                }
+              },
+              "next": {
+                "block": {
+                  "type": "print_text",
+                  "id": "dVTxJPUi_sO!AuNY#oor",
+                  "inputs": {
+                    "TEXT": {
+                      "shadow": {
+                        "type": "text",
+                        "id": "=L-/-1HT`]edbp63Mo8Q",
+                        "fields": {
+                          "TEXT": "Hold left mouse button down to look around"
+                        }
+                      }
+                    },
+                    "DURATION": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "PAPV5~p4xMSO]ZA,_=pN",
+                        "fields": {
+                          "NUM": 30
+                        }
+                      }
+                    },
+                    "COLOR": {
+                      "shadow": {
+                        "type": "colour",
+                        "id": "w+iegX|E(VYe9KaiAi;Q",
+                        "fields": {
+                          "COLOR": "#000080"
+                        }
+                      }
+                    }
+                  },
+                  "next": {
+                    "block": {
+                      "type": "print_text",
+                      "id": "C2d:3-H=Y=ZcI:RlzSA+",
+                      "inputs": {
+                        "TEXT": {
+                          "shadow": {
+                            "type": "text",
+                            "id": "rDKLD?S[.4^HZ(g*vX^y",
+                            "fields": {
+                              "TEXT": "W - forward; S backward; Space - Jump five endings to collect"
+                            }
+                          }
+                        },
+                        "DURATION": {
+                          "shadow": {
+                            "type": "math_number",
+                            "id": "V.~W]u#$|n]}Z.DA(vN3",
+                            "fields": {
+                              "NUM": 30
+                            }
+                          }
+                        },
+                        "COLOR": {
+                          "shadow": {
+                            "type": "colour",
+                            "id": "T=:hhU7UFGsFu|G!a8J!",
+                            "fields": {
+                              "COLOR": "#000080"
+                            }
+                          }
+                        }
+                      },
+                      "next": {
+                        "block": {
+                          "type": "create_plane",
+                          "id": "t873lSZ7va(/9IHP~C+I",
+                          "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" has_do=\"false\"></mutation>",
+                          "fields": {
+                            "ID_VAR": {
+                              "id": "ufv_Lvx58^-g.B#vF*#="
+                            }
+                          },
+                          "inputs": {
+                            "COLOR": {
+                              "shadow": {
+                                "type": "colour",
+                                "id": "$(`V,1)zSP}2iB!dO2*l",
+                                "fields": {
+                                  "COLOR": "#339999"
+                                }
+                              }
+                            },
+                            "WIDTH": {
+                              "shadow": {
+                                "type": "math_number",
+                                "id": "@K|}i-1Jr?za+HI+Y:G|",
+                                "fields": {
+                                  "NUM": 2
+                                }
+                              }
+                            },
+                            "HEIGHT": {
+                              "shadow": {
+                                "type": "math_number",
+                                "id": "zN+G(@O:9yGy^aE|G:E#",
+                                "fields": {
+                                  "NUM": 2.5
+                                }
+                              }
+                            },
+                            "X": {
+                              "shadow": {
+                                "type": "math_number",
+                                "id": "wpd+6YffCqbiMD(V-Fp^",
+                                "fields": {
+                                  "NUM": 14.748
+                                }
+                              }
+                            },
+                            "Y": {
+                              "shadow": {
+                                "type": "math_number",
+                                "id": "^%tsRF]M4^[.}mfD-[Oa",
+                                "fields": {
+                                  "NUM": 1.5
+                                }
+                              }
+                            },
+                            "Z": {
+                              "shadow": {
+                                "type": "math_number",
+                                "id": "N1(#k7THUO_aC(k!2{Zy",
+                                "fields": {
+                                  "NUM": 0
+                                }
+                              }
+                            }
+                          },
+                          "next": {
+                            "block": {
+                              "type": "rotate_model_xyz",
+                              "id": "1HvhA$VssbE;b6zGJz~u",
+                              "fields": {
+                                "MODEL": {
+                                  "id": "ufv_Lvx58^-g.B#vF*#="
+                                }
+                              },
+                              "inputs": {
+                                "X": {
+                                  "shadow": {
+                                    "type": "math_number",
+                                    "id": "I/gOZWLA!.(/l+q4b}97",
+                                    "fields": {
+                                      "NUM": 0
+                                    }
+                                  }
+                                },
+                                "Y": {
+                                  "shadow": {
+                                    "type": "math_number",
+                                    "id": "wj`G2o);;hcI2l9q8p{A",
+                                    "fields": {
+                                      "NUM": 90
+                                    }
+                                  }
+                                },
+                                "Z": {
+                                  "shadow": {
+                                    "type": "math_number",
+                                    "id": "dBsz(pR2SW,FQPkA8WiE",
+                                    "fields": {
+                                      "NUM": 0
+                                    }
+                                  }
+                                }
+                              },
+                              "next": {
+                                "block": {
+                                  "type": "say",
+                                  "id": "]tO`m9y4,Xy{e?A%)Jt(",
+                                  "fields": {
+                                    "MESH_VAR": {
+                                      "id": "ufv_Lvx58^-g.B#vF*#="
+                                    },
+                                    "MODE": "ADD",
+                                    "ASYNC": "START"
+                                  },
+                                  "inputs": {
+                                    "TEXT": {
+                                      "shadow": {
+                                        "type": "text",
+                                        "id": "}/lEEB$J^h5x!AM:[hvl",
+                                        "fields": {
+                                          "TEXT": "🐈"
+                                        }
+                                      }
+                                    },
+                                    "DURATION": {
+                                      "shadow": {
+                                        "type": "math_number",
+                                        "id": "),bGnk.B?ii3[qge!/Q1",
+                                        "fields": {
+                                          "NUM": 0
+                                        }
+                                      }
+                                    },
+                                    "TEXT_COLOR": {
+                                      "shadow": {
+                                        "type": "colour",
+                                        "id": "TW@%Fo1-):6C`mXIxT0?",
+                                        "fields": {
+                                          "COLOR": "#000000"
+                                        }
+                                      }
+                                    },
+                                    "BACKGROUND_COLOR": {
+                                      "shadow": {
+                                        "type": "colour",
+                                        "id": "V{`g~$31?pZpe2LeOxeu",
+                                        "fields": {
+                                          "COLOR": "#ffffff"
+                                        }
+                                      }
+                                    },
+                                    "ALPHA": {
+                                      "shadow": {
+                                        "type": "math_number",
+                                        "id": "dsNDqM|BThMSYh9KmSq!",
+                                        "fields": {
+                                          "NUM": 0
+                                        }
+                                      }
+                                    },
+                                    "SIZE": {
+                                      "shadow": {
+                                        "type": "math_number",
+                                        "id": "..%/H:!NY*xv%T)A*cT4",
+                                        "fields": {
+                                          "NUM": 56
+                                        }
+                                      }
+                                    }
+                                  },
+                                  "next": {
+                                    "block": {
+                                      "type": "say",
+                                      "id": "VXfQA96!I_4xT2D%zf/o",
+                                      "fields": {
+                                        "MESH_VAR": {
+                                          "id": "ufv_Lvx58^-g.B#vF*#="
+                                        },
+                                        "MODE": "ADD",
+                                        "ASYNC": "START"
+                                      },
+                                      "inputs": {
+                                        "TEXT": {
+                                          "shadow": {
+                                            "type": "text",
+                                            "id": "u4h=3]hY3#Y/MEwjk7A8",
+                                            "fields": {
+                                              "TEXT": "Meow"
+                                            }
+                                          }
+                                        },
+                                        "DURATION": {
+                                          "shadow": {
+                                            "type": "math_number",
+                                            "id": "Xt7_QKmX14nfXVx(=.k7",
+                                            "fields": {
+                                              "NUM": 0
+                                            }
+                                          }
+                                        },
+                                        "TEXT_COLOR": {
+                                          "shadow": {
+                                            "type": "colour",
+                                            "id": "hNPSNy1QvPuCVd(Q6x?*",
+                                            "fields": {
+                                              "COLOR": "#ffffff"
+                                            }
+                                          }
+                                        },
+                                        "BACKGROUND_COLOR": {
+                                          "shadow": {
+                                            "type": "colour",
+                                            "id": "dwG$P~(CDDO%1W$VL1%c",
+                                            "fields": {
+                                              "COLOR": "#00cccc"
+                                            }
+                                          }
+                                        },
+                                        "ALPHA": {
+                                          "shadow": {
+                                            "type": "math_number",
+                                            "id": "^H_=_3Bi[wd/jIOrtQVP",
+                                            "fields": {
+                                              "NUM": 1
+                                            }
+                                          }
+                                        },
+                                        "SIZE": {
+                                          "shadow": {
+                                            "type": "math_number",
+                                            "id": ";IG3_:,jMqdK@8vq46nM",
+                                            "fields": {
+                                              "NUM": 28
+                                            }
+                                          }
+                                        }
+                                      },
+                                      "next": {
+                                        "block": {
+                                          "type": "say",
+                                          "id": "K0]36!*{cWv[u5HXJB8q",
+                                          "fields": {
+                                            "MESH_VAR": {
+                                              "id": "ufv_Lvx58^-g.B#vF*#="
+                                            },
+                                            "MODE": "ADD",
+                                            "ASYNC": "START"
+                                          },
+                                          "inputs": {
+                                            "TEXT": {
+                                              "shadow": {
+                                                "type": "text",
+                                                "id": "GcvooEaRI)h-;SAJp]u:",
+                                                "fields": {
+                                                  "TEXT": " "
+                                                }
+                                              }
+                                            },
+                                            "DURATION": {
+                                              "shadow": {
+                                                "type": "math_number",
+                                                "id": "V0/!]_0x8^uMh8|K=ij-",
+                                                "fields": {
+                                                  "NUM": 0
+                                                }
+                                              }
+                                            },
+                                            "TEXT_COLOR": {
+                                              "shadow": {
+                                                "type": "colour",
+                                                "id": "JgI|]+H/yEcfxt].P]=K",
+                                                "fields": {
+                                                  "COLOR": "#ffffff"
+                                                }
+                                              }
+                                            },
+                                            "BACKGROUND_COLOR": {
+                                              "shadow": {
+                                                "type": "colour",
+                                                "id": "lr13QHojKw!{q%1{5;?5",
+                                                "fields": {
+                                                  "COLOR": "#00cccc"
+                                                }
+                                              }
+                                            },
+                                            "ALPHA": {
+                                              "shadow": {
+                                                "type": "math_number",
+                                                "id": "#Hd}sw#Hz)lDQ_(897/(",
+                                                "fields": {
+                                                  "NUM": 0
+                                                }
+                                              }
+                                            },
+                                            "SIZE": {
+                                              "shadow": {
+                                                "type": "math_number",
+                                                "id": "F/3n.+7vzf%9~Mno|}$^",
+                                                "fields": {
+                                                  "NUM": 8
+                                                }
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "start",
+        "id": "rYSM[9*$cgU?cfx}y-dk",
+        "x": 10,
+        "y": 6747,
+        "inputs": {
+          "DO": {
+            "block": {
+              "type": "variables_set",
+              "id": ".AuI]Q-=J(Ry.dX^Y#t,",
+              "fields": {
+                "VAR": {
+                  "id": "DetuuxWKd*Q_?Jr-Sz*k"
+                }
+              },
+              "inputs": {
+                "VALUE": {
+                  "block": {
+                    "type": "logic_boolean",
+                    "id": "uStSp[#G2$FoT.*Q#xLR",
+                    "fields": {
+                      "BOOL": "FALSE"
+                    }
+                  }
+                }
+              },
+              "next": {
+                "block": {
+                  "type": "load_character",
+                  "id": "qVv%4N?Ua8v:PXVAhJ+m",
+                  "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" has_do=\"false\"></mutation>",
+                  "fields": {
+                    "ID_VAR": {
+                      "id": "f=8($HYZoE:IjT|U8x8J"
+                    },
+                    "MODELS": "Cat.glb"
+                  },
+                  "inputs": {
+                    "SCALE": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "xhu0|8}-+))[(~xmC)5N",
+                        "fields": {
+                          "NUM": 0.5
+                        }
+                      }
+                    },
+                    "X": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "]Ks3iRJ3.,zdBpDSOB)-",
+                        "fields": {
+                          "NUM": 12.5
+                        }
+                      }
+                    },
+                    "Y": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "S18QsrTHjO%cMn-DVOrq",
+                        "fields": {
+                          "NUM": 5.6
+                        }
+                      }
+                    },
+                    "Z": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "%$Vqge{3]!Wqo:il^zg(",
+                        "fields": {
+                          "NUM": 3.6
+                        }
+                      }
+                    },
+                    "HAIR_COLOR": {
+                      "shadow": {
+                        "type": "colour",
+                        "id": "_@ZrxGl!~Hb(Iu#QoHg7",
+                        "fields": {
+                          "COLOR": "#663300"
+                        }
+                      }
+                    },
+                    "SKIN_COLOR": {
+                      "shadow": {
+                        "type": "skin_colour",
+                        "id": "02YbB#;?`WZseCq}gfV[",
+                        "fields": {
+                          "COLOR": "#fff5e1"
+                        }
+                      }
+                    },
+                    "EYES_COLOR": {
+                      "shadow": {
+                        "type": "colour",
+                        "id": "o:fpX{bS7{ucmN=~T81$",
+                        "fields": {
+                          "COLOR": "#000099"
+                        }
+                      }
+                    },
+                    "TSHIRT_COLOR": {
+                      "shadow": {
+                        "type": "colour",
+                        "id": "xV)|X-$Q!0!0sKOvBo8=",
+                        "fields": {
+                          "COLOR": "#ffffff"
+                        }
+                      }
+                    },
+                    "SHORTS_COLOR": {
+                      "shadow": {
+                        "type": "colour",
+                        "id": "Q=eS%czQ?-ZJ:A#bD[B`",
+                        "fields": {
+                          "COLOR": "#ffffff"
+                        }
+                      }
+                    },
+                    "SLEEVES_COLOR": {
+                      "shadow": {
+                        "type": "colour",
+                        "id": "_S={ORh]pF%Q@j};3Rb;",
+                        "fields": {
+                          "COLOR": "#ffffff"
+                        }
+                      }
+                    }
+                  },
+                  "next": {
+                    "block": {
+                      "type": "add_physics",
+                      "id": "}[0KVV#U`=m1,aAs`kQ0",
+                      "fields": {
+                        "MODEL_VAR": {
+                          "id": "f=8($HYZoE:IjT|U8x8J"
+                        },
+                        "PHYSICS_TYPE": "DYNAMIC"
+                      },
+                      "next": {
+                        "block": {
+                          "type": "camera_follow",
+                          "id": "/n^2f7_/,Uaoz15%igTi",
+                          "fields": {
+                            "MESH_VAR": {
+                              "id": "f=8($HYZoE:IjT|U8x8J"
+                            }
+                          },
+                          "inputs": {
+                            "RADIUS": {
+                              "block": {
+                                "type": "math_number",
+                                "id": "5Ef~8ykG.o`hlj)50Z4V",
+                                "fields": {
+                                  "NUM": 7
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "on_event",
+        "id": "z(*s03cGJ=4OqgQOaeQJ",
+        "x": 10,
+        "y": 10131,
+        "collapsed": true,
+        "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" inline=\"false\"></mutation>",
+        "inputs": {
+          "EVENT_NAME": {
+            "shadow": {
+              "type": "text",
+              "id": "2l-vvWh6Tyt9EN;P16l/",
+              "fields": {
+                "TEXT": "jumped"
+              }
+            }
+          },
+          "DO": {
+            "block": {
+              "type": "play_animation",
+              "id": "s+]yV2Hm=,yiOkxZ?e[+",
+              "fields": {
+                "ANIMATION_NAME": "Jump",
+                "MODEL": {
+                  "id": "f=8($HYZoE:IjT|U8x8J"
+                }
+              },
+              "next": {
+                "block": {
+                  "type": "switch_animation",
+                  "id": ":N^;i$*7Z1v-C,M5PoSJ",
+                  "fields": {
+                    "MODEL": {
+                      "id": "f=8($HYZoE:IjT|U8x8J"
+                    },
+                    "ANIMATION_NAME": "Jump_Idle"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "on_event",
+        "id": "cWUxspp/*vx]T$1YYX;j",
+        "x": 10,
+        "y": 10219,
+        "collapsed": true,
+        "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" inline=\"false\"></mutation>",
+        "inputs": {
+          "EVENT_NAME": {
+            "shadow": {
+              "type": "text",
+              "id": "Mo@lq+$+kg|L17^qIu5@",
+              "fields": {
+                "TEXT": "landed"
+              }
+            }
+          },
+          "DO": {
+            "block": {
+              "type": "play_animation",
+              "id": "5q{L+oU%Q[YPaCfo#pM#",
+              "fields": {
+                "ANIMATION_NAME": "Jump_Land",
+                "MODEL": {
+                  "id": "f=8($HYZoE:IjT|U8x8J"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "start",
+        "id": "x2X9+eEI@un=]E4?2L4a",
+        "x": 10,
+        "y": 8305,
+        "inputs": {
+          "DO": {
+            "block": {
+              "type": "create_cylinder",
+              "id": "5ynRJt03;?mV)XQ^P8DJ",
+              "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" has_do=\"false\"></mutation>",
+              "fields": {
+                "ID_VAR": {
+                  "id": "!Cpw6fm?0GR)6f$^fj9y"
+                }
+              },
+              "inputs": {
+                "COLOR": {
+                  "shadow": {
+                    "type": "colour",
+                    "id": "%7^H6Y}n*SV`RYn;xuCx",
+                    "fields": {
+                      "COLOR": "#666666"
+                    }
+                  }
+                },
+                "HEIGHT": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "OuO!5E5:rgZuXM,Ee18c",
+                    "fields": {
+                      "NUM": 0.2
+                    }
+                  }
+                },
+                "DIAMETER_TOP": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "G!6:-6Igw76)0xf8IWl8",
+                    "fields": {
+                      "NUM": 1
+                    }
+                  }
+                },
+                "DIAMETER_BOTTOM": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "!sgyDKT.jWE@?i|zFcQM",
+                    "fields": {
+                      "NUM": 1
+                    }
+                  }
+                },
+                "TESSELLATIONS": {
+                  "block": {
+                    "type": "math_number",
+                    "id": "@w+sdbl~+7I]V|os-25n",
+                    "fields": {
+                      "NUM": 24
+                    }
+                  }
+                },
+                "X": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "!yUP`~Y7VpCWt*[S]E;7",
+                    "fields": {
+                      "NUM": 5
+                    }
+                  }
+                },
+                "Y": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "t_vqA)5Byoj9Z)49|rf#",
+                    "fields": {
+                      "NUM": 0
+                    }
+                  }
+                },
+                "Z": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "(D]rNWuaB]!`k86Jpk,1",
+                    "fields": {
+                      "NUM": 0
+                    }
+                  }
+                }
+              },
+              "next": {
+                "block": {
+                  "type": "create_cylinder",
+                  "id": "?jAi[aOUlY7f90(;ZzWW",
+                  "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" has_do=\"false\"></mutation>",
+                  "fields": {
+                    "ID_VAR": {
+                      "id": "zajp7W},#zh-I6~Ea21,"
+                    }
+                  },
+                  "inputs": {
+                    "COLOR": {
+                      "shadow": {
+                        "type": "colour",
+                        "id": "gkoYL4p+_X-X46*UBirT",
+                        "fields": {
+                          "COLOR": "#666666"
+                        }
+                      }
+                    },
+                    "HEIGHT": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "uu1G$`hNto,8tQ9eP6za",
+                        "fields": {
+                          "NUM": 3
+                        }
+                      }
+                    },
+                    "DIAMETER_TOP": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "QYQXH9*0AHU%U;Ut]57q",
+                        "fields": {
+                          "NUM": 0.1
+                        }
+                      }
+                    },
+                    "DIAMETER_BOTTOM": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "3N2X3shSqFQ7[8k4f2wx",
+                        "fields": {
+                          "NUM": 0.1
+                        }
+                      }
+                    },
+                    "TESSELLATIONS": {
+                      "block": {
+                        "type": "math_number",
+                        "id": "IpjC,(V6?Un031gt09^}",
+                        "fields": {
+                          "NUM": 24
+                        }
+                      }
+                    },
+                    "X": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "/)q9hVLN$WW|}{w`D,w9",
+                        "fields": {
+                          "NUM": 5
+                        }
+                      }
+                    },
+                    "Y": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "N#6Wtn=ctTit[N%`Z)=N",
+                        "fields": {
+                          "NUM": 0
+                        }
+                      }
+                    },
+                    "Z": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "ebOxDjb~B5^.%|O}iyj9",
+                        "fields": {
+                          "NUM": 0
+                        }
+                      }
+                    }
+                  },
+                  "next": {
+                    "block": {
+                      "type": "create_cylinder",
+                      "id": "8^Oz@AvYcZV{hh5QJK/q",
+                      "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" has_do=\"false\"></mutation>",
+                      "fields": {
+                        "ID_VAR": {
+                          "id": "b*?w$oS*j#Y7za}WOmZW"
+                        }
+                      },
+                      "inputs": {
+                        "COLOR": {
+                          "shadow": {
+                            "type": "colour",
+                            "id": "Aaqv4a0}jp)K=D!TQDR4",
+                            "fields": {
+                              "COLOR": "#ffcc00"
+                            }
+                          }
+                        },
+                        "HEIGHT": {
+                          "shadow": {
+                            "type": "math_number",
+                            "id": "w@b4kyxxaLl2`{9VuTBF",
+                            "fields": {
+                              "NUM": 1
+                            }
+                          }
+                        },
+                        "DIAMETER_TOP": {
+                          "shadow": {
+                            "type": "math_number",
+                            "id": "xo7jB8K;sRYi#vz#++MW",
+                            "fields": {
+                              "NUM": 1
+                            }
+                          }
+                        },
+                        "DIAMETER_BOTTOM": {
+                          "shadow": {
+                            "type": "math_number",
+                            "id": "2jF)0R6!Q,F?ZO[DfYu.",
+                            "fields": {
+                              "NUM": 2
+                            }
+                          }
+                        },
+                        "TESSELLATIONS": {
+                          "block": {
+                            "type": "math_number",
+                            "id": "1#[z$ob4JgZ%^QCD/Pv[",
+                            "fields": {
+                              "NUM": 24
+                            }
+                          }
+                        },
+                        "X": {
+                          "shadow": {
+                            "type": "math_number",
+                            "id": "v$dVxB[;*O+7mLXvnexG",
+                            "fields": {
+                              "NUM": 5
+                            }
+                          }
+                        },
+                        "Y": {
+                          "shadow": {
+                            "type": "math_number",
+                            "id": ".c`b@]FN|.k$!)UF`K5g",
+                            "fields": {
+                              "NUM": 2
+                            }
+                          }
+                        },
+                        "Z": {
+                          "shadow": {
+                            "type": "math_number",
+                            "id": "B_mjWjmXtOgb}w`}uM{l",
+                            "fields": {
+                              "NUM": 0
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "start",
+        "id": "hY:X_i:YhrhfnLm_)_tX",
+        "x": 10,
+        "y": 8713,
+        "inputs": {
+          "DO": {
+            "block": {
+              "type": "create_cylinder",
+              "id": "FQ2lS(FKAgXAn:3iSNVf",
+              "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" has_do=\"false\"></mutation>",
+              "fields": {
+                "ID_VAR": {
+                  "id": "|#SyK!9E^,vxoJ,]swA3"
+                }
+              },
+              "inputs": {
+                "COLOR": {
+                  "shadow": {
+                    "type": "colour",
+                    "id": "M6hC*/z-gOsX8zo9u~%P",
+                    "fields": {
+                      "COLOR": "#663300"
+                    }
+                  }
+                },
+                "HEIGHT": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "`tk4CS!Ep-DI_);Q2Dxb",
+                    "fields": {
+                      "NUM": 0.2
+                    }
+                  }
+                },
+                "DIAMETER_TOP": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "|89!|K4.B3j~GoYlj**X",
+                    "fields": {
+                      "NUM": 2.5
+                    }
+                  }
+                },
+                "DIAMETER_BOTTOM": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "{;ugN58ZT{~dMhgTB1,c",
+                    "fields": {
+                      "NUM": 2.5
+                    }
+                  }
+                },
+                "TESSELLATIONS": {
+                  "block": {
+                    "type": "math_number",
+                    "id": "Oj1+{{JX21k_+P}$.~T;",
+                    "fields": {
+                      "NUM": 24
+                    }
+                  }
+                },
+                "X": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "]5/5iXJM%a.x!PGe/sos",
+                    "fields": {
+                      "NUM": 0
+                    }
+                  }
+                },
+                "Y": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "W|^Sa3M0u2#H.jQg:ry+",
+                    "fields": {
+                      "NUM": 1
+                    }
+                  }
+                },
+                "Z": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "{23-ch4{Sh=he)Mj,k.%",
+                    "fields": {
+                      "NUM": 5
+                    }
+                  }
+                }
+              },
+              "next": {
+                "block": {
+                  "type": "create_cylinder",
+                  "id": "=8ghv}[O#P%+Y;oG@CA{",
+                  "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" has_do=\"false\"></mutation>",
+                  "fields": {
+                    "ID_VAR": {
+                      "id": "Ysl-HDy(txp/CbABgDS|"
+                    }
+                  },
+                  "inputs": {
+                    "COLOR": {
+                      "shadow": {
+                        "type": "colour",
+                        "id": "k.E`}wu9xcvd/gV;$;dT",
+                        "fields": {
+                          "COLOR": "#663300"
+                        }
+                      }
+                    },
+                    "HEIGHT": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "x_Lgtx#8Bc2JY^#5nXk}",
+                        "fields": {
+                          "NUM": 0.2
+                        }
+                      }
+                    },
+                    "DIAMETER_TOP": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": ";~Ad$87{~uM0A$uIlk0P",
+                        "fields": {
+                          "NUM": 1
+                        }
+                      }
+                    },
+                    "DIAMETER_BOTTOM": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "I_/;vU{Nv=r%){e?UYuF",
+                        "fields": {
+                          "NUM": 1
+                        }
+                      }
+                    },
+                    "TESSELLATIONS": {
+                      "block": {
+                        "type": "math_number",
+                        "id": "@l0O7A8h;xswb;s*P)F4",
+                        "fields": {
+                          "NUM": 24
+                        }
+                      }
+                    },
+                    "X": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "JU?ZuDN(u{;,)W~tXepb",
+                        "fields": {
+                          "NUM": 0
+                        }
+                      }
+                    },
+                    "Y": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "eJj@hYOiRb|2rErJ5xvn",
+                        "fields": {
+                          "NUM": 0
+                        }
+                      }
+                    },
+                    "Z": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "i*3=V`P!=FKJs|%OeY8J",
+                        "fields": {
+                          "NUM": 5
+                        }
+                      }
+                    }
+                  },
+                  "next": {
+                    "block": {
+                      "type": "create_cylinder",
+                      "id": "k7`8Q7@}]JG~JhcHcE4I",
+                      "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" has_do=\"false\"></mutation>",
+                      "fields": {
+                        "ID_VAR": {
+                          "id": "DZ?Kjna}66(eB6JID5B!"
+                        }
+                      },
+                      "inputs": {
+                        "COLOR": {
+                          "shadow": {
+                            "type": "colour",
+                            "id": "_nS7{}L!FR:opeC]Ts:!",
+                            "fields": {
+                              "COLOR": "#663300"
+                            }
+                          }
+                        },
+                        "HEIGHT": {
+                          "shadow": {
+                            "type": "math_number",
+                            "id": "MjAVi1=5IMZtC0nZBM^e",
+                            "fields": {
+                              "NUM": 1
+                            }
+                          }
+                        },
+                        "DIAMETER_TOP": {
+                          "shadow": {
+                            "type": "math_number",
+                            "id": "KW^/G_mqhkr%OE=0kG2,",
+                            "fields": {
+                              "NUM": 0.3
+                            }
+                          }
+                        },
+                        "DIAMETER_BOTTOM": {
+                          "shadow": {
+                            "type": "math_number",
+                            "id": "b*[Fy1#3)P5w3^6n#+)A",
+                            "fields": {
+                              "NUM": 0.2
+                            }
+                          }
+                        },
+                        "TESSELLATIONS": {
+                          "block": {
+                            "type": "math_number",
+                            "id": "0:P?Rd}Vh}nyDpdZ9h:y",
+                            "fields": {
+                              "NUM": 24
+                            }
+                          }
+                        },
+                        "X": {
+                          "shadow": {
+                            "type": "math_number",
+                            "id": "0NbVghMVlsIR#.qarbpn",
+                            "fields": {
+                              "NUM": 0
+                            }
+                          }
+                        },
+                        "Y": {
+                          "shadow": {
+                            "type": "math_number",
+                            "id": "~fR@[^(g;@8V4.G?=DtR",
+                            "fields": {
+                              "NUM": 0
+                            }
+                          }
+                        },
+                        "Z": {
+                          "shadow": {
+                            "type": "math_number",
+                            "id": "O#Q(1bqUpr6Vwr}5nT@S",
+                            "fields": {
+                              "NUM": 5
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "start",
+        "id": "eT|!(*#K^(S73CH9P,HP",
+        "x": 10,
+        "y": 9121,
+        "inputs": {
+          "DO": {
+            "block": {
+              "type": "load_object",
+              "id": "r6B=C]52(x|gyi0whyQ=",
+              "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" has_do=\"true\"></mutation>",
+              "fields": {
+                "ID_VAR": {
+                  "id": "|rTP7I`lWn^Tk/[dmlXl"
+                },
+                "MODELS": "Star.glb"
+              },
+              "inputs": {
+                "COLOR": {
+                  "shadow": {
+                    "type": "colour",
+                    "id": "cZ}vK^{93an~lSsY5qx[",
+                    "fields": {
+                      "COLOR": "#ff6666"
+                    }
+                  }
+                },
+                "SCALE": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "hgHRco5}9%.RAS|gL^6o",
+                    "fields": {
+                      "NUM": 1.2
+                    }
+                  }
+                },
+                "X": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "W$~U[=pu@fi=g+.kM%:B",
+                    "fields": {
+                      "NUM": 2
+                    }
+                  }
+                },
+                "Y": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "@qU4Gu{AtFH^e!i-,jFg",
+                    "fields": {
+                      "NUM": 0.9
+                    }
+                  }
+                },
+                "Z": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "n2,tGx(X{[`Dm|Y*bq45",
+                    "fields": {
+                      "NUM": 0.7
+                    }
+                  }
+                },
+                "DO": {
+                  "block": {
+                    "type": "rotate_to",
+                    "id": "7GW13+;8z^OS0s5roc7j",
+                    "fields": {
+                      "MODEL": {
+                        "id": "|rTP7I`lWn^Tk/[dmlXl"
+                      }
+                    },
+                    "inputs": {
+                      "X": {
+                        "shadow": {
+                          "type": "math_number",
+                          "id": "h/LRj~xkUcwsn[HdO/8x",
+                          "fields": {
+                            "NUM": -17
+                          }
+                        }
+                      },
+                      "Y": {
+                        "shadow": {
+                          "type": "math_number",
+                          "id": "mFe`ce8hYk^,Tz1O-gu%",
+                          "fields": {
+                            "NUM": 10.6
+                          }
+                        }
+                      },
+                      "Z": {
+                        "shadow": {
+                          "type": "math_number",
+                          "id": "|;cVicq^Dc@QB9|QrSb7",
+                          "fields": {
+                            "NUM": -12.6
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "next": {
+                "block": {
+                  "type": "load_object",
+                  "id": ".5z`9.(7R2i/8HO,^hcu",
+                  "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" has_do=\"true\"></mutation>",
+                  "fields": {
+                    "ID_VAR": {
+                      "id": "W^j~}v}8FT[Rqf(4I`fe"
+                    },
+                    "MODELS": "Heart.glb"
+                  },
+                  "inputs": {
+                    "COLOR": {
+                      "shadow": {
+                        "type": "colour",
+                        "id": "Pg`p6MOA{Rr.i2A;F.?B",
+                        "fields": {
+                          "COLOR": "#ff6666"
+                        }
+                      }
+                    },
+                    "SCALE": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "i9_ETHARbNO,%LZ10`9/",
+                        "fields": {
+                          "NUM": 1
+                        }
+                      }
+                    },
+                    "X": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "jv_t^~$xHld~R~#Dter3",
+                        "fields": {
+                          "NUM": -1.9
+                        }
+                      }
+                    },
+                    "Y": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "Wf41Wc`oh#BxNUo8CA0%",
+                        "fields": {
+                          "NUM": 1.1
+                        }
+                      }
+                    },
+                    "Z": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "F92F=B*1rW!z[!1D^lQN",
+                        "fields": {
+                          "NUM": 1.1
+                        }
+                      }
+                    },
+                    "DO": {
+                      "block": {
+                        "type": "rotate_to",
+                        "id": "^?tS[2thPTbJuJJ8W9x[",
+                        "fields": {
+                          "MODEL": {
+                            "id": "W^j~}v}8FT[Rqf(4I`fe"
+                          }
+                        },
+                        "inputs": {
+                          "X": {
+                            "shadow": {
+                              "type": "math_number",
+                              "id": "zQ3c)*S09W%vybwoSQ0i",
+                              "fields": {
+                                "NUM": -24.8
+                              }
+                            }
+                          },
+                          "Y": {
+                            "shadow": {
+                              "type": "math_number",
+                              "id": "j77z]|A?b8Qloibu`8?B",
+                              "fields": {
+                                "NUM": -0.7
+                              }
+                            }
+                          },
+                          "Z": {
+                            "shadow": {
+                              "type": "math_number",
+                              "id": "20+BHyUbFeQDJS_2G[9W",
+                              "fields": {
+                                "NUM": 19.9
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "start",
+        "id": "(jKkAzt;0Z#m/u[hVgN9",
+        "x": 10,
+        "y": 9559,
+        "inputs": {
+          "DO": {
+            "block": {
+              "type": "create_box",
+              "id": "|;u-=C)jqkTlVW?hbr7m",
+              "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" has_do=\"false\"></mutation>",
+              "fields": {
+                "ID_VAR": {
+                  "id": "msOWnf.64/BXjUK_RbV4"
+                }
+              },
+              "inputs": {
+                "COLOR": {
+                  "shadow": {
+                    "type": "colour",
+                    "id": "=R_DqTOq);krLqOoP;|s",
+                    "fields": {
+                      "COLOR": "#996633"
+                    }
+                  }
+                },
+                "WIDTH": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "g^rq^oWlj9Rk4QGdmK=s",
+                    "fields": {
+                      "NUM": 3
+                    }
+                  }
+                },
+                "HEIGHT": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "]9|Nst:zSL|-+:-Ro(f%",
+                    "fields": {
+                      "NUM": 0.3
+                    }
+                  }
+                },
+                "DEPTH": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "-RkYjd=)+Q`u}6#MawwL",
+                    "fields": {
+                      "NUM": 1.2
+                    }
+                  }
+                },
+                "X": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "7]H:ECnD0%sh0i-*fXKs",
+                    "fields": {
+                      "NUM": 0
+                    }
+                  }
+                },
+                "Y": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "n]GNLDKuT3MFE`5JflLF",
+                    "fields": {
+                      "NUM": 2
+                    }
+                  }
+                },
+                "Z": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "L8MF1++6TZC`[@fx;{,,",
+                    "fields": {
+                      "NUM": -14.5
+                    }
+                  }
+                }
+              },
+              "next": {
+                "block": {
+                  "type": "create_box",
+                  "id": "G,O0T8nH7X-!b|(x~{E!",
+                  "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" has_do=\"false\"></mutation>",
+                  "fields": {
+                    "ID_VAR": {
+                      "id": "h_SJ@AdOox?xDv|o}1P8"
+                    }
+                  },
+                  "inputs": {
+                    "COLOR": {
+                      "shadow": {
+                        "type": "colour",
+                        "id": "=GZZlGI#Qk40kyMkomz(",
+                        "fields": {
+                          "COLOR": "#ffcc00"
+                        }
+                      }
+                    },
+                    "WIDTH": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "/Hn.1LV{FYq1/0gxXv?(",
+                        "fields": {
+                          "NUM": 0.3
+                        }
+                      }
+                    },
+                    "HEIGHT": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "n-OQS:okw8(41;9opJMK",
+                        "fields": {
+                          "NUM": 1
+                        }
+                      }
+                    },
+                    "DEPTH": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "WLAD:E;lv5E]iJS=6V(K",
+                        "fields": {
+                          "NUM": 0.6
+                        }
+                      }
+                    },
+                    "X": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "81yz)q:Pr^s8iYZzEJR6",
+                        "fields": {
+                          "NUM": 0
+                        }
+                      }
+                    },
+                    "Y": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "JSZfO1+u}==+XA/ODut,",
+                        "fields": {
+                          "NUM": 2.3
+                        }
+                      }
+                    },
+                    "Z": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "zSYFV3Y7/3IIU4bHu*jr",
+                        "fields": {
+                          "NUM": -14.3
+                        }
+                      }
+                    }
+                  },
+                  "next": {
+                    "block": {
+                      "type": "create_box",
+                      "id": "A!Ny@Ww]-9LEsnR|;E]U",
+                      "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" has_do=\"false\"></mutation>",
+                      "fields": {
+                        "ID_VAR": {
+                          "id": "%3Eb!MzjL*9G3[:0z~GI"
+                        }
+                      },
+                      "inputs": {
+                        "COLOR": {
+                          "shadow": {
+                            "type": "colour",
+                            "id": "}Dg5G^4h|RuMWF/kOS80",
+                            "fields": {
+                              "COLOR": "#00cccc"
+                            }
+                          }
+                        },
+                        "WIDTH": {
+                          "shadow": {
+                            "type": "math_number",
+                            "id": "[-XZK1yZPt,ZlKdyrgpM",
+                            "fields": {
+                              "NUM": 0.3
+                            }
+                          }
+                        },
+                        "HEIGHT": {
+                          "shadow": {
+                            "type": "math_number",
+                            "id": "ZJ[6lL;CSXW!OB/e`%Lo",
+                            "fields": {
+                              "NUM": 1.05
+                            }
+                          }
+                        },
+                        "DEPTH": {
+                          "shadow": {
+                            "type": "math_number",
+                            "id": "}CjPJVqlfvNP+V+)uIIN",
+                            "fields": {
+                              "NUM": 0.6
+                            }
+                          }
+                        },
+                        "X": {
+                          "shadow": {
+                            "type": "math_number",
+                            "id": "[81o[=h.Y~d9choG|;AE",
+                            "fields": {
+                              "NUM": -0.3
+                            }
+                          }
+                        },
+                        "Y": {
+                          "shadow": {
+                            "type": "math_number",
+                            "id": ";0dCB(3`^c=xFXovv0:Q",
+                            "fields": {
+                              "NUM": 2.3
+                            }
+                          }
+                        },
+                        "Z": {
+                          "shadow": {
+                            "type": "math_number",
+                            "id": "7ySCu*gN5j;NFUl^ogT,",
+                            "fields": {
+                              "NUM": -14.4
+                            }
+                          }
+                        }
+                      },
+                      "next": {
+                        "block": {
+                          "type": "create_box",
+                          "id": "|dL!AhodG8=gX`RsXO!L",
+                          "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" has_do=\"false\"></mutation>",
+                          "fields": {
+                            "ID_VAR": {
+                              "id": "=K=8ku@TL_kbp/xOk5p}"
+                            }
+                          },
+                          "inputs": {
+                            "COLOR": {
+                              "shadow": {
+                                "type": "colour",
+                                "id": "n%f}+j8]#)0%x3E{GK#k",
+                                "fields": {
+                                  "COLOR": "#ff6666"
+                                }
+                              }
+                            },
+                            "WIDTH": {
+                              "shadow": {
+                                "type": "math_number",
+                                "id": "j-%E*9_X/n@]a^E5[-sN",
+                                "fields": {
+                                  "NUM": 0.4
+                                }
+                              }
+                            },
+                            "HEIGHT": {
+                              "shadow": {
+                                "type": "math_number",
+                                "id": "U`.H?#8rDy,Y[9Z:ld,D",
+                                "fields": {
+                                  "NUM": 1.1
+                                }
+                              }
+                            },
+                            "DEPTH": {
+                              "shadow": {
+                                "type": "math_number",
+                                "id": "tp/REsCCN(x$F9:]9J|n",
+                                "fields": {
+                                  "NUM": 0.7
+                                }
+                              }
+                            },
+                            "X": {
+                              "shadow": {
+                                "type": "math_number",
+                                "id": "jebdkmxZ(fgFJxU!Zp,~",
+                                "fields": {
+                                  "NUM": 0.3
+                                }
+                              }
+                            },
+                            "Y": {
+                              "shadow": {
+                                "type": "math_number",
+                                "id": "B1mPH%cF{uCzjYVQ8+d8",
+                                "fields": {
+                                  "NUM": 2.3
+                                }
+                              }
+                            },
+                            "Z": {
+                              "shadow": {
+                                "type": "math_number",
+                                "id": "A6_-62[/apH%b6YLs+j=",
+                                "fields": {
+                                  "NUM": -14.4
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "forever",
+        "id": "rzARP?f-rL_OMXQ]LzxO",
+        "x": 10,
+        "y": 10043,
+        "collapsed": true,
+        "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" inline=\"false\"></mutation>",
+        "inputs": {
+          "DO": {
+            "block": {
+              "type": "controls_if",
+              "id": "iVo]ukYO9I+wQn`*H)CK",
+              "inputs": {
+                "IF0": {
+                  "block": {
+                    "type": "logic_operation",
+                    "id": "s-;}V0N+upGf6#)=myhq",
+                    "fields": {
+                      "OP": "AND"
+                    },
+                    "inputs": {
+                      "A": {
+                        "block": {
+                          "type": "variables_get",
+                          "id": "wPq;B$waW~Gn6UaELyvZ",
+                          "fields": {
+                            "VAR": {
+                              "id": "DetuuxWKd*Q_?Jr-Sz*k"
+                            }
+                          }
+                        }
+                      },
+                      "B": {
+                        "block": {
+                          "type": "touching_surface",
+                          "id": "pYY4_KdpG{msr/#m|Fw2",
+                          "fields": {
+                            "MODEL_VAR": {
+                              "id": "f=8($HYZoE:IjT|U8x8J"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "DO0": {
+                  "block": {
+                    "type": "variables_set",
+                    "id": "yIoOSuG(jOqAv|(mndDq",
+                    "fields": {
+                      "VAR": {
+                        "id": "DetuuxWKd*Q_?Jr-Sz*k"
+                      }
+                    },
+                    "inputs": {
+                      "VALUE": {
+                        "block": {
+                          "type": "logic_boolean",
+                          "id": "|?~P_nN~5OU.W7OuC7N:",
+                          "fields": {
+                            "BOOL": "FALSE"
+                          }
+                        }
+                      }
+                    },
+                    "next": {
+                      "block": {
+                        "type": "broadcast_event",
+                        "id": "[?br{3X;%v-Mm,@--]4A",
+                        "inputs": {
+                          "EVENT_NAME": {
+                            "block": {
+                              "type": "text",
+                              "id": "oL6tKVV}q3hDdnLLn5F3",
+                              "fields": {
+                                "TEXT": "landed"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "next": {
+                "block": {
+                  "type": "controls_if",
+                  "id": "TzLJVJO%Pg-F$$?cLSqN",
+                  "inputs": {
+                    "IF0": {
+                      "block": {
+                        "type": "logic_operation",
+                        "id": "MX[@dxJ^~Bc,=g0m2J_g",
+                        "fields": {
+                          "OP": "AND"
+                        },
+                        "inputs": {
+                          "A": {
+                            "block": {
+                              "type": "key_pressed",
+                              "id": "N97lR+}U#x9EDfY/#fMF",
+                              "fields": {
+                                "KEY": " "
+                              }
+                            }
+                          },
+                          "B": {
+                            "block": {
+                              "type": "logic_negate",
+                              "id": "wc%?n:Nt7+g#7,cIcRKZ",
+                              "inputs": {
+                                "BOOL": {
+                                  "block": {
+                                    "type": "variables_get",
+                                    "id": "j6qahurZ8iIRF#3Cx.+x",
+                                    "fields": {
+                                      "VAR": {
+                                        "id": "DetuuxWKd*Q_?Jr-Sz*k"
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "DO0": {
+                      "block": {
+                        "type": "apply_force",
+                        "id": "/16X7gajx#K]svapIx^n",
+                        "fields": {
+                          "MESH_VAR": {
+                            "id": "f=8($HYZoE:IjT|U8x8J"
+                          }
+                        },
+                        "inputs": {
+                          "X": {
+                            "shadow": {
+                              "type": "math_number",
+                              "id": "nl]/?kEp@MPb01;9a0ux",
+                              "fields": {
+                                "NUM": 0
+                              }
+                            }
+                          },
+                          "Y": {
+                            "shadow": {
+                              "type": "math_number",
+                              "id": "z`WDHm.[q=.9~^[.Wy40",
+                              "fields": {
+                                "NUM": 5
+                              }
+                            }
+                          },
+                          "Z": {
+                            "shadow": {
+                              "type": "math_number",
+                              "id": "0_)[yKpuWaqph-g7-*`6",
+                              "fields": {
+                                "NUM": 0
+                              }
+                            }
+                          }
+                        },
+                        "next": {
+                          "block": {
+                            "type": "variables_set",
+                            "id": "6E|wA1nOau9[?nLDQCZf",
+                            "fields": {
+                              "VAR": {
+                                "id": "DetuuxWKd*Q_?Jr-Sz*k"
+                              }
+                            },
+                            "inputs": {
+                              "VALUE": {
+                                "block": {
+                                  "type": "logic_boolean",
+                                  "id": "`Uy)_xNUmEg_k7[;w/2}",
+                                  "fields": {
+                                    "BOOL": "TRUE"
+                                  }
+                                }
+                              }
+                            },
+                            "next": {
+                              "block": {
+                                "type": "broadcast_event",
+                                "id": "~pA{BT(hxo;^5xG24EjQ",
+                                "inputs": {
+                                  "EVENT_NAME": {
+                                    "block": {
+                                      "type": "text",
+                                      "id": "r0OS.dfuX0)U}ux@O4,g",
+                                      "fields": {
+                                        "TEXT": "jumped"
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "next": {
+                    "block": {
+                      "type": "controls_if",
+                      "id": "7hT$50H]_xd)Ew.J/~pd",
+                      "extraState": {
+                        "elseIfCount": 3
+                      },
+                      "inputs": {
+                        "IF0": {
+                          "block": {
+                            "type": "key_pressed",
+                            "id": ")+*t5,#I4AXnZYp*rPEc",
+                            "fields": {
+                              "KEY": "w"
+                            }
+                          }
+                        },
+                        "DO0": {
+                          "block": {
+                            "type": "move_forward",
+                            "id": "QKj^EO(1k5kR_ECCO4Ed",
+                            "fields": {
+                              "MODEL": {
+                                "id": "f=8($HYZoE:IjT|U8x8J"
+                              },
+                              "DIRECTION": "forward"
+                            },
+                            "inputs": {
+                              "SPEED": {
+                                "shadow": {
+                                  "type": "math_number",
+                                  "id": "F^(DhcF32|g9eny,F4eT",
+                                  "fields": {
+                                    "NUM": 8
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "IF1": {
+                          "block": {
+                            "type": "key_pressed",
+                            "id": "/4w:#{3VumL]p^7bc^+j",
+                            "fields": {
+                              "KEY": "s"
+                            }
+                          }
+                        },
+                        "DO1": {
+                          "block": {
+                            "type": "move_forward",
+                            "id": "o}S{BAZV*pRTEPe(]MM)",
+                            "fields": {
+                              "MODEL": {
+                                "id": "f=8($HYZoE:IjT|U8x8J"
+                              },
+                              "DIRECTION": "forward"
+                            },
+                            "inputs": {
+                              "SPEED": {
+                                "shadow": {
+                                  "type": "math_number",
+                                  "id": "WC~~5hBy6ZBQ~s.rzuFi",
+                                  "fields": {
+                                    "NUM": -8
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "IF2": {
+                          "block": {
+                            "type": "key_pressed",
+                            "id": "LjvMZ{CL9.jn~gft=8%u",
+                            "fields": {
+                              "KEY": "a"
+                            }
+                          }
+                        },
+                        "DO2": {
+                          "block": {
+                            "type": "move_forward",
+                            "id": "RW_w[Rq%O#PEr8QLCgX0",
+                            "fields": {
+                              "MODEL": {
+                                "id": "f=8($HYZoE:IjT|U8x8J"
+                              },
+                              "DIRECTION": "sideways"
+                            },
+                            "inputs": {
+                              "SPEED": {
+                                "shadow": {
+                                  "type": "math_number",
+                                  "id": "(;./-{|/{H4m8u4)(L]L",
+                                  "fields": {
+                                    "NUM": 5
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "IF3": {
+                          "block": {
+                            "type": "key_pressed",
+                            "id": "D*_#^2BWDljE9|;GzCr$",
+                            "fields": {
+                              "KEY": "d"
+                            }
+                          }
+                        },
+                        "DO3": {
+                          "block": {
+                            "type": "move_forward",
+                            "id": "D(Sc?8|r$T@SLur|_4z6",
+                            "fields": {
+                              "MODEL": {
+                                "id": "f=8($HYZoE:IjT|U8x8J"
+                              },
+                              "DIRECTION": "sideways"
+                            },
+                            "inputs": {
+                              "SPEED": {
+                                "shadow": {
+                                  "type": "math_number",
+                                  "id": "B$TD!!lMHLj2+%)W}m5:",
+                                  "fields": {
+                                    "NUM": -5
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "next": {
+                        "block": {
+                          "type": "controls_if",
+                          "id": "|CMJA}L,3#Edqi[z5KVp",
+                          "inputs": {
+                            "IF0": {
+                              "block": {
+                                "type": "logic_negate",
+                                "id": "KN7[xt8qki6}I#BJ#jxC",
+                                "inputs": {
+                                  "BOOL": {
+                                    "block": {
+                                      "type": "variables_get",
+                                      "id": "xg165v:#j/ok0szI|h[o",
+                                      "fields": {
+                                        "VAR": {
+                                          "id": "DetuuxWKd*Q_?Jr-Sz*k"
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            },
+                            "DO0": {
+                              "block": {
+                                "type": "controls_if",
+                                "id": "AK(|pnSQL6`rzO*^V]LP",
+                                "extraState": {
+                                  "hasElse": true
+                                },
+                                "inputs": {
+                                  "IF0": {
+                                    "block": {
+                                      "type": "logic_operation",
+                                      "id": "l1d#]ygQSE78jny8?qC+",
+                                      "fields": {
+                                        "OP": "OR"
+                                      },
+                                      "inputs": {
+                                        "A": {
+                                          "block": {
+                                            "type": "logic_operation",
+                                            "id": "^)J;mTx,Ge`p6l~a.dHB",
+                                            "fields": {
+                                              "OP": "OR"
+                                            },
+                                            "inputs": {
+                                              "A": {
+                                                "block": {
+                                                  "type": "logic_operation",
+                                                  "id": "6ipu@~2Qj=yQ7GEnC1NU",
+                                                  "fields": {
+                                                    "OP": "OR"
+                                                  },
+                                                  "inputs": {
+                                                    "A": {
+                                                      "block": {
+                                                        "type": "key_pressed",
+                                                        "id": "}[RcT7vxRW1S@khNtCs=",
+                                                        "fields": {
+                                                          "KEY": "w"
+                                                        }
+                                                      }
+                                                    },
+                                                    "B": {
+                                                      "block": {
+                                                        "type": "key_pressed",
+                                                        "id": "![l$OhY6LTk`wROoCChT",
+                                                        "fields": {
+                                                          "KEY": "s"
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                }
+                                              },
+                                              "B": {
+                                                "block": {
+                                                  "type": "key_pressed",
+                                                  "id": "OGkF2,rLoMjB8C!St2@A",
+                                                  "fields": {
+                                                    "KEY": "a"
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          }
+                                        },
+                                        "B": {
+                                          "block": {
+                                            "type": "key_pressed",
+                                            "id": "R*k/iC^w@g5uK@0zU,0t",
+                                            "fields": {
+                                              "KEY": "d"
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  },
+                                  "DO0": {
+                                    "block": {
+                                      "type": "switch_animation",
+                                      "id": "5O#beLaySI.:/Vhpdf~s",
+                                      "fields": {
+                                        "MODEL": {
+                                          "id": "f=8($HYZoE:IjT|U8x8J"
+                                        },
+                                        "ANIMATION_NAME": "Walk"
+                                      }
+                                    }
+                                  },
+                                  "ELSE": {
+                                    "block": {
+                                      "type": "switch_animation",
+                                      "id": "0V5^u@Qz61,!=Q!naHa^",
+                                      "fields": {
+                                        "MODEL": {
+                                          "id": "f=8($HYZoE:IjT|U8x8J"
+                                        },
+                                        "ANIMATION_NAME": "Idle"
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "start",
+        "id": "94!ryxBonZ@miJ.cK=E[",
+        "x": 10,
+        "y": 7709,
+        "inputs": {
+          "DO": {
+            "block": {
+              "type": "create_box",
+              "id": "sz[J]Yz!a74yA1YmJC]w",
+              "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" has_do=\"false\"></mutation>",
+              "fields": {
+                "ID_VAR": {
+                  "id": "C-KKu)D3{M*0~p|7NI}u"
+                }
+              },
+              "inputs": {
+                "COLOR": {
+                  "shadow": {
+                    "type": "colour",
+                    "id": "=)X$6jmax(`5)GWBB*3#",
+                    "fields": {
+                      "COLOR": "#00cccc"
+                    }
+                  }
+                },
+                "WIDTH": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "Bc1G}M9y:(A}5N#tf#2H",
+                    "fields": {
+                      "NUM": 6
+                    }
+                  }
+                },
+                "HEIGHT": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "L`#Z5U2z59B+_.lr^l6d",
+                    "fields": {
+                      "NUM": 2
+                    }
+                  }
+                },
+                "DEPTH": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "vAxj^k0[P6!H14D@d($f",
+                    "fields": {
+                      "NUM": 0.5
+                    }
+                  }
+                },
+                "X": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "=A|UA?8.i7pnC7XKm5ln",
+                    "fields": {
+                      "NUM": 0
+                    }
+                  }
+                },
+                "Y": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "uaZ9g8Qyg0JFm-L[UK;6",
+                    "fields": {
+                      "NUM": 0
+                    }
+                  }
+                },
+                "Z": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "^S#xORhtoIu*A.qM}dCI",
+                    "fields": {
+                      "NUM": 0
+                    }
+                  }
+                }
+              },
+              "next": {
+                "block": {
+                  "type": "create_box",
+                  "id": "ww+M{$Fq/rXNGAG3/cRd",
+                  "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" has_do=\"false\"></mutation>",
+                  "fields": {
+                    "ID_VAR": {
+                      "id": "sY6V=PO)VSUv^MfXXecJ"
+                    }
+                  },
+                  "inputs": {
+                    "COLOR": {
+                      "shadow": {
+                        "type": "colour",
+                        "id": "hYQ|ZWNjD+O2K290)tlp",
+                        "fields": {
+                          "COLOR": "#00cccc"
+                        }
+                      }
+                    },
+                    "WIDTH": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "zB3`%xT%ma{(dH]jUGKs",
+                        "fields": {
+                          "NUM": 6
+                        }
+                      }
+                    },
+                    "HEIGHT": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "/?_Zgm^*VKAowmbj(^2@",
+                        "fields": {
+                          "NUM": 1
+                        }
+                      }
+                    },
+                    "DEPTH": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "k?B$)V`[y2walHny!AMc",
+                        "fields": {
+                          "NUM": 2
+                        }
+                      }
+                    },
+                    "X": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "n6M-buI2,ix8vXn:nL6=",
+                        "fields": {
+                          "NUM": 0
+                        }
+                      }
+                    },
+                    "Y": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "f8z=xLI?;]q[akFY8KO2",
+                        "fields": {
+                          "NUM": 0
+                        }
+                      }
+                    },
+                    "Z": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "kZQSL)K)0..slv$7{Akx",
+                        "fields": {
+                          "NUM": 1.25
+                        }
+                      }
+                    }
+                  },
+                  "next": {
+                    "block": {
+                      "type": "create_cylinder",
+                      "id": "ORx|N7A39.40!bE;4pS*",
+                      "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" has_do=\"false\"></mutation>",
+                      "fields": {
+                        "ID_VAR": {
+                          "id": "?I0?8;:-[?_PT3j@LAYf"
+                        }
+                      },
+                      "inputs": {
+                        "COLOR": {
+                          "shadow": {
+                            "type": "colour",
+                            "id": "%UBaJ9Sj_+#5cZm+*gVu",
+                            "fields": {
+                              "COLOR": "#ffcc00"
+                            }
+                          }
+                        },
+                        "HEIGHT": {
+                          "shadow": {
+                            "type": "math_number",
+                            "id": "[Y`GRJC=L,mjwObX4(s1",
+                            "fields": {
+                              "NUM": 2.2
+                            }
+                          }
+                        },
+                        "DIAMETER_TOP": {
+                          "shadow": {
+                            "type": "math_number",
+                            "id": "pfR_UB}@O%cAFrE4F^vU",
+                            "fields": {
+                              "NUM": 0.75
+                            }
+                          }
+                        },
+                        "DIAMETER_BOTTOM": {
+                          "shadow": {
+                            "type": "math_number",
+                            "id": "xqB//0xd$(gFU;wp9k{r",
+                            "fields": {
+                              "NUM": 0.75
+                            }
+                          }
+                        },
+                        "TESSELLATIONS": {
+                          "block": {
+                            "type": "math_number",
+                            "id": "jZYd5[^yZWJN^Lr)##IR",
+                            "fields": {
+                              "NUM": 24
+                            }
+                          }
+                        },
+                        "X": {
+                          "shadow": {
+                            "type": "math_number",
+                            "id": "QS:p9U+zNeh(n+meLY2{",
+                            "fields": {
+                              "NUM": 2.8
+                            }
+                          }
+                        },
+                        "Y": {
+                          "shadow": {
+                            "type": "math_number",
+                            "id": "[[Tkmcz%iFCL=AnVJb?_",
+                            "fields": {
+                              "NUM": 0
+                            }
+                          }
+                        },
+                        "Z": {
+                          "shadow": {
+                            "type": "math_number",
+                            "id": "6}2c,_FkRw3|]Hq%rSOm",
+                            "fields": {
+                              "NUM": 1.3
+                            }
+                          }
+                        }
+                      },
+                      "next": {
+                        "block": {
+                          "type": "create_cylinder",
+                          "id": "]B-9zJ1%ZwdDU*MNGhpk",
+                          "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" has_do=\"false\"></mutation>",
+                          "fields": {
+                            "ID_VAR": {
+                              "id": "cvR!tY:yi`]Ydid4LdDb"
+                            }
+                          },
+                          "inputs": {
+                            "COLOR": {
+                              "shadow": {
+                                "type": "colour",
+                                "id": "vNbN_9#[9Kc#UJ6fVf(N",
+                                "fields": {
+                                  "COLOR": "#ffcc00"
+                                }
+                              }
+                            },
+                            "HEIGHT": {
+                              "shadow": {
+                                "type": "math_number",
+                                "id": "$bAt)##W],.#K34W6-i%",
+                                "fields": {
+                                  "NUM": 2.2
+                                }
+                              }
+                            },
+                            "DIAMETER_TOP": {
+                              "shadow": {
+                                "type": "math_number",
+                                "id": "zr}~gFa1t3Nzp,c`7~]r",
+                                "fields": {
+                                  "NUM": 0.75
+                                }
+                              }
+                            },
+                            "DIAMETER_BOTTOM": {
+                              "shadow": {
+                                "type": "math_number",
+                                "id": "+M6dh1t;_2?~/f:wCs=n",
+                                "fields": {
+                                  "NUM": 0.75
+                                }
+                              }
+                            },
+                            "TESSELLATIONS": {
+                              "block": {
+                                "type": "math_number",
+                                "id": "=c]Wsa}H!.kffV?=}|Y^",
+                                "fields": {
+                                  "NUM": 24
+                                }
+                              }
+                            },
+                            "X": {
+                              "shadow": {
+                                "type": "math_number",
+                                "id": "?y_M}cnu:ucZh/%kWaCb",
+                                "fields": {
+                                  "NUM": -2.8
+                                }
+                              }
+                            },
+                            "Y": {
+                              "shadow": {
+                                "type": "math_number",
+                                "id": "-]SFQ3ti%TO%de?C~F=]",
+                                "fields": {
+                                  "NUM": 0
+                                }
+                              }
+                            },
+                            "Z": {
+                              "shadow": {
+                                "type": "math_number",
+                                "id": "{nHyML*$$LNtXmp9I9|8",
+                                "fields": {
+                                  "NUM": 1.3
+                                }
+                              }
+                            }
+                          },
+                          "next": {
+                            "block": {
+                              "type": "rotate_model_xyz",
+                              "id": "jCwId+J@?{k+VO~%lA(g",
+                              "fields": {
+                                "MODEL": {
+                                  "id": "?I0?8;:-[?_PT3j@LAYf"
+                                }
+                              },
+                              "inputs": {
+                                "X": {
+                                  "shadow": {
+                                    "type": "math_number",
+                                    "id": "c6SRKG+Z-nVA3/HXJ%;B",
+                                    "fields": {
+                                      "NUM": 90
+                                    }
+                                  }
+                                },
+                                "Y": {
+                                  "shadow": {
+                                    "type": "math_number",
+                                    "id": "5(rdX3VHuM%3Px11N![a",
+                                    "fields": {
+                                      "NUM": 0
+                                    }
+                                  }
+                                },
+                                "Z": {
+                                  "shadow": {
+                                    "type": "math_number",
+                                    "id": "~A3r!0zyNNJ|77Wak=oS",
+                                    "fields": {
+                                      "NUM": 0
+                                    }
+                                  }
+                                }
+                              },
+                              "next": {
+                                "block": {
+                                  "type": "rotate_model_xyz",
+                                  "id": "Y{zCr]9`}#4C_|o9R7N7",
+                                  "fields": {
+                                    "MODEL": {
+                                      "id": "cvR!tY:yi`]Ydid4LdDb"
+                                    }
+                                  },
+                                  "inputs": {
+                                    "X": {
+                                      "shadow": {
+                                        "type": "math_number",
+                                        "id": "lb5HS~V_t-Kn_u0NlZ0M",
+                                        "fields": {
+                                          "NUM": 90
+                                        }
+                                      }
+                                    },
+                                    "Y": {
+                                      "shadow": {
+                                        "type": "math_number",
+                                        "id": "5@/}{=q1exud-J!*F7(X",
+                                        "fields": {
+                                          "NUM": 0
+                                        }
+                                      }
+                                    },
+                                    "Z": {
+                                      "shadow": {
+                                        "type": "math_number",
+                                        "id": "iSQr`AO,xpU!X{ZB|GJd",
+                                        "fields": {
+                                          "NUM": 0
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "start",
+        "id": "UKk06-sY.KaN1${n7R8E",
+        "x": 10,
+        "y": 7133,
+        "inputs": {
+          "DO": {
+            "block": {
+              "type": "create_box",
+              "id": "UXccm2||rC13x#i^*:3m",
+              "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" has_do=\"false\"></mutation>",
+              "fields": {
+                "ID_VAR": {
+                  "id": "OY|9=m}caNHyJ?q}9Q(/"
+                }
+              },
+              "inputs": {
+                "COLOR": {
+                  "shadow": {
+                    "type": "colour",
+                    "id": "30krG/smz)~^o!x5{WxD",
+                    "fields": {
+                      "COLOR": "#ff6666"
+                    }
+                  }
+                },
+                "WIDTH": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "Cd6@cZVMr?A+%Vl|zR1-",
+                    "fields": {
+                      "NUM": 30
+                    }
+                  }
+                },
+                "HEIGHT": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "jzNHv]h#kvqt?z^[~^=7",
+                    "fields": {
+                      "NUM": 0.1
+                    }
+                  }
+                },
+                "DEPTH": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "Mk(($910ZTG$o)^NOG3~",
+                    "fields": {
+                      "NUM": 30
+                    }
+                  }
+                },
+                "X": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "^[YC=vh$rR^V.oSWzC}z",
+                    "fields": {
+                      "NUM": 0
+                    }
+                  }
+                },
+                "Y": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "QGnD`8[nyF.MAJ|]mZcC",
+                    "fields": {
+                      "NUM": 0
+                    }
+                  }
+                },
+                "Z": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "YD9LND:r2^asT/m9hu]D",
+                    "fields": {
+                      "NUM": 0
+                    }
+                  }
+                }
+              },
+              "next": {
+                "block": {
+                  "type": "create_box",
+                  "id": "/QQtP}(`.Pm~ZA9js$SX",
+                  "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" has_do=\"false\"></mutation>",
+                  "fields": {
+                    "ID_VAR": {
+                      "id": "wGHXG/L6,_IF?!n`LNh1"
+                    }
+                  },
+                  "inputs": {
+                    "COLOR": {
+                      "shadow": {
+                        "type": "colour",
+                        "id": "VmE5pLcJMW)q+o7$k]m5",
+                        "fields": {
+                          "COLOR": "#ffffcc"
+                        }
+                      },
+                      "block": {
+                        "type": "colour_from_string",
+                        "id": "0=z~J`AB/2R4!%XUCJuB",
+                        "fields": {
+                          "COLOR": "floralwhite"
+                        }
+                      }
+                    },
+                    "WIDTH": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "1Du*xwymtkl$gWX[V)Xb",
+                        "fields": {
+                          "NUM": 30
+                        }
+                      }
+                    },
+                    "HEIGHT": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "flb.9,(Apu*%A2.pQM)B",
+                        "fields": {
+                          "NUM": 10
+                        }
+                      }
+                    },
+                    "DEPTH": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "ofd.{),68:(8ze)|dt(1",
+                        "fields": {
+                          "NUM": 0.5
+                        }
+                      }
+                    },
+                    "X": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "]j%mPgJTVFX0e`/A~**j",
+                        "fields": {
+                          "NUM": 0
+                        }
+                      }
+                    },
+                    "Y": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "|hx^rtHdDn6p?`yLA{5w",
+                        "fields": {
+                          "NUM": 0
+                        }
+                      }
+                    },
+                    "Z": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "0.9?3{9$b_=:-*g)}foe",
+                        "fields": {
+                          "NUM": -15
+                        }
+                      }
+                    }
+                  },
+                  "next": {
+                    "block": {
+                      "type": "create_box",
+                      "id": "e)01E,nr9?v$lT],u_Sl",
+                      "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" has_do=\"false\"></mutation>",
+                      "fields": {
+                        "ID_VAR": {
+                          "id": "IsxH-rsY:XCp.T})[H@{"
+                        }
+                      },
+                      "inputs": {
+                        "COLOR": {
+                          "shadow": {
+                            "type": "colour",
+                            "id": ":NV7SJ@!~+g^*~?Kn+Ws",
+                            "fields": {
+                              "COLOR": "#ffffcc"
+                            }
+                          }
+                        },
+                        "WIDTH": {
+                          "shadow": {
+                            "type": "math_number",
+                            "id": "*4Q82rV)z9[ggO=33:AU",
+                            "fields": {
+                              "NUM": 0.5
+                            }
+                          }
+                        },
+                        "HEIGHT": {
+                          "shadow": {
+                            "type": "math_number",
+                            "id": "(-9]4?ovGB;VQuTyg0NZ",
+                            "fields": {
+                              "NUM": 10
+                            }
+                          }
+                        },
+                        "DEPTH": {
+                          "shadow": {
+                            "type": "math_number",
+                            "id": "u1!-{(DNNHc3*$/i4Rp(",
+                            "fields": {
+                              "NUM": 30
+                            }
+                          }
+                        },
+                        "X": {
+                          "shadow": {
+                            "type": "math_number",
+                            "id": "!.sL_kR(cH26,13I^)QT",
+                            "fields": {
+                              "NUM": -15
+                            }
+                          }
+                        },
+                        "Y": {
+                          "shadow": {
+                            "type": "math_number",
+                            "id": "J?yxF5CD3Z]qZouTqdvD",
+                            "fields": {
+                              "NUM": 0
+                            }
+                          }
+                        },
+                        "Z": {
+                          "shadow": {
+                            "type": "math_number",
+                            "id": "eRWw~~VAf2y--J6qK.tZ",
+                            "fields": {
+                              "NUM": 0
+                            }
+                          }
+                        }
+                      },
+                      "next": {
+                        "block": {
+                          "type": "create_box",
+                          "id": "h~8yh1AGPsppiEb!*3Xn",
+                          "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" has_do=\"false\"></mutation>",
+                          "fields": {
+                            "ID_VAR": {
+                              "id": "usqd~zQJe{3+nu+3`(ak"
+                            }
+                          },
+                          "inputs": {
+                            "COLOR": {
+                              "shadow": {
+                                "type": "colour",
+                                "id": "=L%@$LkiiEPNHTEFVNrJ",
+                                "fields": {
+                                  "COLOR": "#ffffcc"
+                                }
+                              }
+                            },
+                            "WIDTH": {
+                              "shadow": {
+                                "type": "math_number",
+                                "id": "Ocy@:nP4=#e}DL)tMBVW",
+                                "fields": {
+                                  "NUM": 0.5
+                                }
+                              }
+                            },
+                            "HEIGHT": {
+                              "shadow": {
+                                "type": "math_number",
+                                "id": "OuuE@8=4fMvU3:dSZxV%",
+                                "fields": {
+                                  "NUM": 10
+                                }
+                              }
+                            },
+                            "DEPTH": {
+                              "shadow": {
+                                "type": "math_number",
+                                "id": "V,=904KrM~^]zX//m~=|",
+                                "fields": {
+                                  "NUM": 30
+                                }
+                              }
+                            },
+                            "X": {
+                              "shadow": {
+                                "type": "math_number",
+                                "id": "xj+wE,[hpk[$^:{2hetQ",
+                                "fields": {
+                                  "NUM": 15.4
+                                }
+                              }
+                            },
+                            "Y": {
+                              "shadow": {
+                                "type": "math_number",
+                                "id": "Rh3(S0eMS#_deyxd.^e%",
+                                "fields": {
+                                  "NUM": 0
+                                }
+                              }
+                            },
+                            "Z": {
+                              "shadow": {
+                                "type": "math_number",
+                                "id": "7{:K%e$+M7PY%?=X1|k(",
+                                "fields": {
+                                  "NUM": 0
+                                }
+                              }
+                            }
+                          },
+                          "next": {
+                            "block": {
+                              "type": "set_material",
+                              "id": "OK,*^r*c^l^j%I24Left",
+                              "fields": {
+                                "MESH": {
+                                  "id": "OY|9=m}caNHyJ?q}9Q(/"
+                                }
+                              },
+                              "inputs": {
+                                "MATERIAL": {
+                                  "shadow": {
+                                    "type": "material",
+                                    "id": "Z$LOaD;RzQg=$TQmVADT",
+                                    "fields": {
+                                      "TEXTURE_SET": "tiles.png"
+                                    },
+                                    "inputs": {
+                                      "BASE_COLOR": {
+                                        "shadow": {
+                                          "type": "colour",
+                                          "id": "Nv[)dLBpyWvloJF2pHcW",
+                                          "fields": {
+                                            "COLOR": "#ff6666"
+                                          }
+                                        }
+                                      },
+                                      "ALPHA": {
+                                        "shadow": {
+                                          "type": "math_number",
+                                          "id": "Mbj3EL)IH,qGx1o(Z9c!",
+                                          "fields": {
+                                            "NUM": 1
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "start",
+        "id": "`UK:fq1SXFU$${YCvnx~",
+        "x": 10,
+        "y": 5694,
+        "inputs": {
+          "DO": {
+            "block": {
+              "type": "load_character",
+              "id": "qaQ8TKQ^2X][6m.^86@f",
+              "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" has_do=\"true\"></mutation>",
+              "fields": {
+                "ID_VAR": {
+                  "id": "JT3hk7WcijEsT31O|t%v"
+                },
+                "MODELS": "Person.glb"
+              },
+              "inputs": {
+                "SCALE": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": ",;I*`YosvLElTd4Y*z]o",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 1
+                    }
+                  }
+                },
+                "X": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "*tHmwJV%AIyg3~7-D(1Z",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 3.4
+                    }
+                  }
+                },
+                "Y": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": ";/c]b`A83?bO}g(B*R;d",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 0.1
+                    }
+                  }
+                },
+                "Z": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "K9.6E~:Pg#RQk:=]A,}[",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": -13.5
+                    }
+                  }
+                },
+                "HAIR_COLOR": {
+                  "shadow": {
+                    "type": "colour",
+                    "id": "Tb$@PkH+!lwe#1?)5bRX",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "COLOR": "#000000"
+                    }
+                  }
+                },
+                "SKIN_COLOR": {
+                  "shadow": {
+                    "type": "skin_colour",
+                    "id": "or]azV?hq%1xeO9RZ:Gp",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "COLOR": "#a15c33"
+                    }
+                  }
+                },
+                "EYES_COLOR": {
+                  "shadow": {
+                    "type": "colour",
+                    "id": "CS3L8%^*WaN]^nKoya_}",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "COLOR": "#000000"
+                    }
+                  }
+                },
+                "TSHIRT_COLOR": {
+                  "shadow": {
+                    "type": "colour",
+                    "id": "8E!8617OHRZuo:/sw;Dg",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "COLOR": "#ff8f60"
+                    }
+                  }
+                },
+                "SHORTS_COLOR": {
+                  "shadow": {
+                    "type": "colour",
+                    "id": "zH_$5DN=$V1V1MKh/eF|",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "COLOR": "#00008b"
+                    }
+                  }
+                },
+                "SLEEVES_COLOR": {
+                  "shadow": {
+                    "type": "colour",
+                    "id": "fMCc$2:7)bar:*zPG}z6",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "COLOR": "#008b8b"
+                    }
+                  }
+                },
+                "DO": {
+                  "block": {
+                    "type": "rotate_to",
+                    "id": "rNC]`uzW~Zj_Onw)I9Mo",
+                    "fields": {
+                      "MODEL": {
+                        "id": "JT3hk7WcijEsT31O|t%v"
+                      }
+                    },
+                    "inputs": {
+                      "X": {
+                        "shadow": {
+                          "type": "math_number",
+                          "id": "i`U^:#wuiMk!$T4MG^ZN",
+                          "fields": {
+                            "NUM": 0
+                          }
+                        }
+                      },
+                      "Y": {
+                        "shadow": {
+                          "type": "math_number",
+                          "id": "3w=gb=Eg9_/o.rzFUbNm",
+                          "fields": {
+                            "NUM": 178
+                          }
+                        }
+                      },
+                      "Z": {
+                        "shadow": {
+                          "type": "math_number",
+                          "id": "O3b56mw42ft.hs~;A.HX",
+                          "fields": {
+                            "NUM": 0
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "start",
+        "id": "/%z346nOve6+,7RytNc[",
+        "x": 10,
+        "y": 5498,
+        "inputs": {
+          "DO": {
+            "block": {
+              "type": "load_object",
+              "id": "QtL+#zDE$Vb#s}f*jG7x",
+              "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" has_do=\"false\"></mutation>",
+              "fields": {
+                "ID_VAR": {
+                  "id": "6FMdvov6U.|/+/N]A#AI"
+                },
+                "MODELS": "Gem2.glb"
+              },
+              "inputs": {
+                "COLOR": {
+                  "shadow": {
+                    "type": "colour",
+                    "id": "zD?Ai$y=yP4,rrPRqg+}",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "COLOR": "#33ffff"
+                    }
+                  }
+                },
+                "SCALE": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "U(tNsN279qNN`s=]`{k^",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 1
+                    }
+                  }
+                },
+                "X": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "r~-sC,,/3;ffbfJ$p)e[",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": -0.1
+                    }
+                  }
+                },
+                "Y": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "by)+0M_ViZqch!*]xCjF",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 3.9
+                    }
+                  }
+                },
+                "Z": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "`epB]qQmbP-e8i3ic86_",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": -14.7
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "start",
+        "id": "5$fEuPl)5m^E|~aqYJ3/",
+        "x": 10,
+        "y": 5287,
+        "inputs": {
+          "DO": {
+            "block": {
+              "type": "create_cylinder",
+              "id": "DVS7jX`Ywkirdt9KX%!W",
+              "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" has_do=\"false\"></mutation>",
+              "fields": {
+                "ID_VAR": {
+                  "id": "OjJNtV1XEtt[Aj1){Un/"
+                }
+              },
+              "inputs": {
+                "COLOR": {
+                  "shadow": {
+                    "type": "colour",
+                    "id": "yZv4[5Wr[h.84.[1KgxH",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "COLOR": "#52d5c1"
+                    }
+                  }
+                },
+                "HEIGHT": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "$Z8H/Zzq3vunAv}9*zNo",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 1
+                    }
+                  }
+                },
+                "DIAMETER_TOP": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "%(F@Qzx/}i_*InQW!0C-",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 1
+                    }
+                  }
+                },
+                "DIAMETER_BOTTOM": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "OGrvAwwKPn,$=7JBAbJS",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 1
+                    }
+                  }
+                },
+                "TESSELLATIONS": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "=w:pEpP;Q{ZC4Poj7Ii#",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 24
+                    }
+                  }
+                },
+                "X": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "=/6j,TNC;Cw48uc.h}4q",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": -2.9
+                    }
+                  }
+                },
+                "Y": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "g@}[^Zt[TLKh#YMK*ml{",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 0.1
+                    }
+                  }
+                },
+                "Z": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "KN,KsxI{8$[^@1(g$uk7",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": -14
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "start",
+        "id": ",zo{Z=G-biq$=pHa-86v",
+        "x": 10,
+        "y": 3673,
+        "inputs": {
+          "DO": {
+            "block": {
+              "type": "set_sky_color",
+              "id": "-elcF#}J.J6:/MK#/Y-2",
+              "inputs": {
+                "COLOR": {
+                  "shadow": {
+                    "type": "colour",
+                    "id": "ivwJp4gX46957|hK]`.y",
+                    "fields": {
+                      "COLOR": "#33ffff"
+                    }
+                  }
+                }
+              },
+              "next": {
+                "block": {
+                  "type": "create_ground",
+                  "id": "nY:0zg6gWU!`wWFJHPjq",
+                  "inputs": {
+                    "COLOR": {
+                      "shadow": {
+                        "type": "colour",
+                        "id": "-u39B~2Yd:74-rylxm8X",
+                        "fields": {
+                          "COLOR": "#71bc78"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "when_touches",
+        "id": "v|VG%Y,H%tdP+-B#/oM,",
+        "x": 10,
+        "y": 3889,
+        "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" inline=\"false\"></mutation>",
+        "fields": {
+          "MODEL_VAR": {
+            "id": "f=8($HYZoE:IjT|U8x8J"
+          },
+          "TRIGGER": "OnIntersectionEnterTrigger",
+          "OTHER_MODEL_VAR": {
+            "id": "6FMdvov6U.|/+/N]A#AI"
+          }
+        },
+        "inputs": {
+          "DO": {
+            "block": {
+              "type": "broadcast_event",
+              "id": "e!.a1hr^{AcSA0Yh_P;9",
+              "inputs": {
+                "EVENT_NAME": {
+                  "shadow": {
+                    "type": "text",
+                    "id": "%L^z6VOEcD7l2N~Fi.f[",
+                    "fields": {
+                      "TEXT": "book"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "on_event",
+        "id": "n*~-d[}fr@zu{P87c`.L",
+        "x": 10,
+        "y": 5003,
+        "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" inline=\"false\"></mutation>",
+        "inputs": {
+          "EVENT_NAME": {
+            "shadow": {
+              "type": "text",
+              "id": "y$$(A:KW:05JbmSQeGw+",
+              "fields": {
+                "TEXT": "book"
+              }
+            }
+          },
+          "DO": {
+            "block": {
+              "type": "camera_follow",
+              "id": "L.,7!/4Gw%`]zqc;Fv)o",
+              "fields": {
+                "MESH_VAR": {
+                  "id": "h_SJ@AdOox?xDv|o}1P8"
+                }
+              },
+              "inputs": {
+                "RADIUS": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": ":a=TKOJREIvc`chp7xiJ",
+                    "fields": {
+                      "NUM": 7
+                    }
+                  }
+                }
+              },
+              "next": {
+                "block": {
+                  "type": "say",
+                  "id": "[a=(iTeeVa(a5DEyu{]T",
+                  "fields": {
+                    "MESH_VAR": {
+                      "id": "h_SJ@AdOox?xDv|o}1P8"
+                    },
+                    "MODE": "ADD",
+                    "ASYNC": "START"
+                  },
+                  "inputs": {
+                    "TEXT": {
+                      "shadow": {
+                        "type": "text",
+                        "id": ")T5ECA1cVyzE2R`(72WF",
+                        "fields": {
+                          "TEXT": "Secret book ending"
+                        }
+                      }
+                    },
+                    "DURATION": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "[+yEHS/04L92,}U6ah.%",
+                        "fields": {
+                          "NUM": 3
+                        }
+                      }
+                    },
+                    "TEXT_COLOR": {
+                      "shadow": {
+                        "type": "colour",
+                        "id": "MD7Lb)N#nqCNQpkG:pd,",
+                        "fields": {
+                          "COLOR": "#000000"
+                        }
+                      }
+                    },
+                    "BACKGROUND_COLOR": {
+                      "shadow": {
+                        "type": "colour",
+                        "id": "zay(]GDD2|3-}ELkc;~u",
+                        "fields": {
+                          "COLOR": "#ffffff"
+                        }
+                      }
+                    },
+                    "ALPHA": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "]]h2/u%bKP`Py6.=PU)(",
+                        "fields": {
+                          "NUM": 1
+                        }
+                      }
+                    },
+                    "SIZE": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "8_?dj.OBxc()ZLh[vF{e",
+                        "fields": {
+                          "NUM": 20
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "start",
+        "id": "t,r_XW~HKH#WM.g0?1YQ",
+        "x": 10,
+        "y": 2786,
+        "inputs": {
+          "DO": {
+            "block": {
+              "type": "load_character",
+              "id": "`.50+u306RjgP}BI{|.(",
+              "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" has_do=\"true\"></mutation>",
+              "fields": {
+                "ID_VAR": {
+                  "id": "e?j{RmJ5qW:L8%g-|s{}"
+                },
+                "MODELS": "Character1.glb"
+              },
+              "inputs": {
+                "SCALE": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "I%#IYB:Y2#9aRyaDWGsN",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 1
+                    }
+                  }
+                },
+                "X": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "$ZHX5Yh|~{]:b+.}J{Ia",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 4.9
+                    }
+                  }
+                },
+                "Y": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "aO.@1hOX1A(GKs)Z!)84",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 3
+                    }
+                  }
+                },
+                "Z": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "2q@X?7w`n7vpUfylnn0R",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 2
+                    }
+                  }
+                },
+                "HAIR_COLOR": {
+                  "shadow": {
+                    "type": "colour",
+                    "id": "w)pDmd~!mRM%rCNv$|a{",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "COLOR": "#000000"
+                    }
+                  }
+                },
+                "SKIN_COLOR": {
+                  "shadow": {
+                    "type": "skin_colour",
+                    "id": "*9lsJ]`v^DAI`n,5#^da",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "COLOR": "#a15c33"
+                    }
+                  }
+                },
+                "EYES_COLOR": {
+                  "shadow": {
+                    "type": "colour",
+                    "id": "X@Yvp*bRtcRCTLPh(D%U",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "COLOR": "#000000"
+                    }
+                  }
+                },
+                "TSHIRT_COLOR": {
+                  "shadow": {
+                    "type": "colour",
+                    "id": "6~f9ID7c5K!~Qu+g3I||",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "COLOR": "#ff8f60"
+                    }
+                  }
+                },
+                "SHORTS_COLOR": {
+                  "shadow": {
+                    "type": "colour",
+                    "id": "[)Tv?(EOuS!EC4Ya]Dob",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "COLOR": "#00008b"
+                    }
+                  }
+                },
+                "SLEEVES_COLOR": {
+                  "shadow": {
+                    "type": "colour",
+                    "id": "Jj:vfE!lD8x0t*s#HPFg",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "COLOR": "#008b8b"
+                    }
+                  }
+                },
+                "DO": {
+                  "block": {
+                    "type": "rotate_to",
+                    "id": "{cUuXG*#y[*OORn;[_7N",
+                    "fields": {
+                      "MODEL": {
+                        "id": "e?j{RmJ5qW:L8%g-|s{}"
+                      }
+                    },
+                    "inputs": {
+                      "X": {
+                        "shadow": {
+                          "type": "math_number",
+                          "id": "hQVkZ8F?v.DtT8}fu.Ph",
+                          "fields": {
+                            "NUM": 77.6
+                          }
+                        }
+                      },
+                      "Y": {
+                        "shadow": {
+                          "type": "math_number",
+                          "id": "VabKrUd%uhr{AHBsLoi2",
+                          "fields": {
+                            "NUM": 0
+                          }
+                        }
+                      },
+                      "Z": {
+                        "shadow": {
+                          "type": "math_number",
+                          "id": "@Bg,s!,,2wXSF^F}ivK$",
+                          "fields": {
+                            "NUM": 0
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "start",
+        "id": "JuNhY)ezIb7uadwV{[@h",
+        "x": 10,
+        "y": 2015,
+        "inputs": {
+          "DO": {
+            "block": {
+              "type": "create_sphere",
+              "id": "Y-QiT?05i{;$C{p3`jE`",
+              "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" has_do=\"false\"></mutation>",
+              "fields": {
+                "ID_VAR": {
+                  "id": "z6H.T_sPlCtQ5GHn1Zn*"
+                }
+              },
+              "inputs": {
+                "COLOR": {
+                  "shadow": {
+                    "type": "colour",
+                    "id": "ydz(uH}TLTIH#bdS#9ds",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "COLOR": "#6b61c5"
+                    }
+                  }
+                },
+                "DIAMETER_X": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "a/jQE*z++SX=(!lw1TxN",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 1
+                    }
+                  }
+                },
+                "DIAMETER_Y": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "SOn4u_4p6n;$#FYZxA%F",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 1
+                    }
+                  }
+                },
+                "DIAMETER_Z": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "j8C=4u5qoQ(jNz$b0ZqA",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 1
+                    }
+                  }
+                },
+                "X": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": ",$+v2H`-%+11C:o(Fv`+",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 5
+                    }
+                  }
+                },
+                "Y": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "{sMA;/Yd8_wFua~TFmT;",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 4.7
+                    }
+                  }
+                },
+                "Z": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "P0n4@o6JWvf7(4T[Od=p",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 4.3
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "start",
+        "id": "WC:#t~Fl;x.QRG+_n5.4",
+        "x": 10,
+        "y": 1608,
+        "inputs": {
+          "DO": {
+            "block": {
+              "type": "create_cylinder",
+              "id": "$xh|JBr)vJcCIec@naeF",
+              "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" has_do=\"false\"></mutation>",
+              "fields": {
+                "ID_VAR": {
+                  "id": "}MVdqq@fh-L,C7k|#}jz"
+                }
+              },
+              "inputs": {
+                "COLOR": {
+                  "shadow": {
+                    "type": "colour",
+                    "id": "qV_;R]n!*AbpcA6D#Ut:",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "COLOR": "#24b1a9"
+                    }
+                  }
+                },
+                "HEIGHT": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "USV|qb/%CJK9M.ltHyG`",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 1
+                    }
+                  }
+                },
+                "DIAMETER_TOP": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "g9:FkR.nV}0Vqy%zt+tT",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 1
+                    }
+                  }
+                },
+                "DIAMETER_BOTTOM": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "6f-w7)+WDXr9~!1^xEy;",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 1
+                    }
+                  }
+                },
+                "TESSELLATIONS": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": ";S?!lZYInug4Wr~L:RUd",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 24
+                    }
+                  }
+                },
+                "X": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "}.jN7J[LxtYl==?UKid2",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 4.8
+                    }
+                  }
+                },
+                "Y": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "v4Y23aBPk:O%BALPpgcd",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 5
+                    }
+                  }
+                },
+                "Z": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "L;:IY_-Eib.DHt*B|(2q",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 6.2
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "start",
+        "id": "mM85n?mZ`0o-2jzcSx4N",
+        "x": 10,
+        "y": 2226,
+        "inputs": {
+          "DO": {
+            "block": {
+              "type": "load_object",
+              "id": "x^h.7NrHrM%M-(/Ns]Yh",
+              "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" has_do=\"false\"></mutation>",
+              "fields": {
+                "ID_VAR": {
+                  "id": "eVsaM4S}p1`,CCaXTx_8"
+                },
+                "MODELS": "Coin.glb"
+              },
+              "inputs": {
+                "COLOR": {
+                  "shadow": {
+                    "type": "colour",
+                    "id": ")d=At6,1lL-a*%ibxk@{",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "COLOR": "#f4c542"
+                    }
+                  }
+                },
+                "SCALE": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "4/G4q!^XO05!Gcgy;#]j",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 1
+                    }
+                  }
+                },
+                "X": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "~b}B9RSRlPOxsS|A++fZ",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 4.7
+                    }
+                  }
+                },
+                "Y": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "mr*2k3rt*)O-D/Nwg[yG",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 5.9
+                    }
+                  }
+                },
+                "Z": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "PYo_sZ#vjrxeV7ZR7zTL",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 6.8
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "when_touches",
+        "id": "ec$JJR/Uh@P[]8_=xb6^",
+        "x": 10,
+        "y": 4071,
+        "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" inline=\"false\"></mutation>",
+        "fields": {
+          "MODEL_VAR": {
+            "id": "f=8($HYZoE:IjT|U8x8J"
+          },
+          "TRIGGER": "OnIntersectionEnterTrigger",
+          "OTHER_MODEL_VAR": {
+            "id": "eVsaM4S}p1`,CCaXTx_8"
+          }
+        },
+        "inputs": {
+          "DO": {
+            "block": {
+              "type": "broadcast_event",
+              "id": "H[PvDHl;,dN~2e)uFG[b",
+              "inputs": {
+                "EVENT_NAME": {
+                  "shadow": {
+                    "type": "text",
+                    "id": "P%qB~jLHt8*L)~q2^.^Z",
+                    "fields": {
+                      "TEXT": "parkour"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "on_event",
+        "id": "Os{[6H3jQnaqNR7%%gcq",
+        "x": 10,
+        "y": 4435,
+        "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" inline=\"false\"></mutation>",
+        "inputs": {
+          "EVENT_NAME": {
+            "shadow": {
+              "type": "text",
+              "id": "Nd@Bg^ES^q{gng3WYW8n",
+              "fields": {
+                "TEXT": "parkour"
+              }
+            }
+          },
+          "DO": {
+            "block": {
+              "type": "camera_follow",
+              "id": "`K0bX)P5)k)LDd:WnY`j",
+              "fields": {
+                "MESH_VAR": {
+                  "id": "sY6V=PO)VSUv^MfXXecJ"
+                }
+              },
+              "inputs": {
+                "RADIUS": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "nj,ktU@^I4xv+7t)]2!/",
+                    "fields": {
+                      "NUM": 7
+                    }
+                  }
+                }
+              },
+              "next": {
+                "block": {
+                  "type": "say",
+                  "id": "H)1#p$:*ro|0QEbf}abV",
+                  "fields": {
+                    "MESH_VAR": {
+                      "id": "sY6V=PO)VSUv^MfXXecJ"
+                    },
+                    "MODE": "ADD",
+                    "ASYNC": "START"
+                  },
+                  "inputs": {
+                    "TEXT": {
+                      "shadow": {
+                        "type": "text",
+                        "id": "yfOF~g3L*U6x+gD%L~w|",
+                        "fields": {
+                          "TEXT": "Parkour!"
+                        }
+                      }
+                    },
+                    "DURATION": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "sxeWd]9Vs,~EH*:sG;Y*",
+                        "fields": {
+                          "NUM": 3
+                        }
+                      }
+                    },
+                    "TEXT_COLOR": {
+                      "shadow": {
+                        "type": "colour",
+                        "id": "xVX;wpy|hDi?0w*6C1VD",
+                        "fields": {
+                          "COLOR": "#000000"
+                        }
+                      }
+                    },
+                    "BACKGROUND_COLOR": {
+                      "shadow": {
+                        "type": "colour",
+                        "id": ";6Mb+LxOZ7W24+#vru1/",
+                        "fields": {
+                          "COLOR": "#ffffff"
+                        }
+                      }
+                    },
+                    "ALPHA": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "*lm2_~dfe*dDp3},zL6Z",
+                        "fields": {
+                          "NUM": 1
+                        }
+                      }
+                    },
+                    "SIZE": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "3AF7]4MoXGfLHZ+mFQ:|",
+                        "fields": {
+                          "NUM": 20
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "start",
+        "id": "lWLb{zJs:xtg,D3Qh#hC",
+        "x": 10,
+        "y": 1819,
+        "inputs": {
+          "DO": {
+            "block": {
+              "type": "load_object",
+              "id": "v32w.K^P/ynq`I17HF-=",
+              "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" has_do=\"false\"></mutation>",
+              "fields": {
+                "ID_VAR": {
+                  "id": "#|AE)!gT$,oY{zbFq6q~"
+                },
+                "MODELS": "Gem3.glb"
+              },
+              "inputs": {
+                "COLOR": {
+                  "shadow": {
+                    "type": "colour",
+                    "id": "ULY-0f*LDV0a~o;Q2vba",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "COLOR": "#ff4500"
+                    }
+                  }
+                },
+                "SCALE": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "=-oi:;|)!T1D=yq#K*0!",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 1
+                    }
+                  }
+                },
+                "X": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "4}[.[K[VX`OweiaS+^|a",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 4
+                    }
+                  }
+                },
+                "Y": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "LK3w-MHeXlKy:!N6VNhZ",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 0
+                    }
+                  }
+                },
+                "Z": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "`07=Oh2c93(:f21-IbP3",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 48.3
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "on_event",
+        "id": "wBz$7yG_L]=#5GdmGCK=",
+        "x": 10,
+        "y": 3105,
+        "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" inline=\"false\"></mutation>",
+        "inputs": {
+          "EVENT_NAME": {
+            "shadow": {
+              "type": "text",
+              "id": "l$S+^Gu[XMXOgyA-V]CR",
+              "fields": {
+                "TEXT": "out"
+              }
+            }
+          },
+          "DO": {
+            "block": {
+              "type": "camera_follow",
+              "id": "pB{FE`c5OMe-|PG)pOb[",
+              "fields": {
+                "MESH_VAR": {
+                  "id": "#|AE)!gT$,oY{zbFq6q~"
+                }
+              },
+              "inputs": {
+                "RADIUS": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "Q0q.U:d3Oa{*HxPj7Y~8",
+                    "fields": {
+                      "NUM": 10
+                    }
+                  }
+                }
+              },
+              "next": {
+                "block": {
+                  "type": "say",
+                  "id": "1pI@@crkM)3AMAjH9vL0",
+                  "fields": {
+                    "MESH_VAR": {
+                      "id": "#|AE)!gT$,oY{zbFq6q~"
+                    },
+                    "MODE": "ADD",
+                    "ASYNC": "START"
+                  },
+                  "inputs": {
+                    "TEXT": {
+                      "shadow": {
+                        "type": "text",
+                        "id": "oEZCDyO2oEP-sx(_;$=?",
+                        "fields": {
+                          "TEXT": "out of bounds ending"
+                        }
+                      }
+                    },
+                    "DURATION": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "(|sb0l.msq!#~A2l~?dw",
+                        "fields": {
+                          "NUM": 3
+                        }
+                      }
+                    },
+                    "TEXT_COLOR": {
+                      "shadow": {
+                        "type": "colour",
+                        "id": "^g7q8AU!vsaWMiHvO=oA",
+                        "fields": {
+                          "COLOR": "#000000"
+                        }
+                      }
+                    },
+                    "BACKGROUND_COLOR": {
+                      "shadow": {
+                        "type": "colour",
+                        "id": "[UFlA;Y@}~H3FFtF/{u.",
+                        "fields": {
+                          "COLOR": "#ffffff"
+                        }
+                      }
+                    },
+                    "ALPHA": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "A*;;0~vS;1iGQC^*0.WZ",
+                        "fields": {
+                          "NUM": 1
+                        }
+                      }
+                    },
+                    "SIZE": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "Swt8Uk2FSh;[9gNO3bI~",
+                        "fields": {
+                          "NUM": 20
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "when_touches",
+        "id": "zM%8;,`t+icD{017YNh%",
+        "x": 10,
+        "y": 2422,
+        "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" inline=\"false\"></mutation>",
+        "fields": {
+          "MODEL_VAR": {
+            "id": "f=8($HYZoE:IjT|U8x8J"
+          },
+          "TRIGGER": "OnIntersectionEnterTrigger",
+          "OTHER_MODEL_VAR": {
+            "id": "#|AE)!gT$,oY{zbFq6q~"
+          }
+        },
+        "inputs": {
+          "DO": {
+            "block": {
+              "type": "broadcast_event",
+              "id": ")Mc}.f(xj7[{ql`[Ch{a",
+              "inputs": {
+                "EVENT_NAME": {
+                  "shadow": {
+                    "type": "text",
+                    "id": "fC,V@i4yp|:x9KO50eHG",
+                    "fields": {
+                      "TEXT": "out"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "start",
+        "id": "h5kwsNopOr6,M9@M~,mu",
+        "x": 10,
+        "y": 1412,
+        "inputs": {
+          "DO": {
+            "block": {
+              "type": "load_object",
+              "id": "l.l3A|_p--+I/#Po8`6:",
+              "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" has_do=\"false\"></mutation>",
+              "fields": {
+                "ID_VAR": {
+                  "id": "Dhn1p%uJg-lHQUs97FXl"
+                },
+                "MODELS": "egg.glb"
+              },
+              "inputs": {
+                "COLOR": {
+                  "shadow": {
+                    "type": "colour",
+                    "id": "y1@4C~rYEM5d*MR3y4;o",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "COLOR": "#fffcec"
+                    }
+                  }
+                },
+                "SCALE": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "*elt8N/PWVdIlNxn,#2|",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 1
+                    }
+                  }
+                },
+                "X": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "Et{ncoY``+tKr2sh)h5~",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 15.8
+                    }
+                  }
+                },
+                "Y": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "gx:rq67*0CoY+KK?eU52",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 2.1
+                    }
+                  }
+                },
+                "Z": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "ZIH=_i[6.oOb=,]j6:o!",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 0
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "when_touches",
+        "id": "#R?+,9+FQgdnYITO!.OE",
+        "x": 10,
+        "y": 2604,
+        "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" inline=\"false\"></mutation>",
+        "fields": {
+          "MODEL_VAR": {
+            "id": "f=8($HYZoE:IjT|U8x8J"
+          },
+          "TRIGGER": "OnIntersectionEnterTrigger",
+          "OTHER_MODEL_VAR": {
+            "id": "Dhn1p%uJg-lHQUs97FXl"
+          }
+        },
+        "inputs": {
+          "DO": {
+            "block": {
+              "type": "broadcast_event",
+              "id": "r?Wx9A{I,y%7AnlhotIP",
+              "inputs": {
+                "EVENT_NAME": {
+                  "shadow": {
+                    "type": "text",
+                    "id": "c_5%i{1AN;B`@PzI$JxQ",
+                    "fields": {
+                      "TEXT": "Meow"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "on_event",
+        "id": "^S??zW@9[rz:$p|p;SEy",
+        "x": 10,
+        "y": 3389,
+        "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" inline=\"false\"></mutation>",
+        "inputs": {
+          "EVENT_NAME": {
+            "shadow": {
+              "type": "text",
+              "id": "2[?MqhscL;Jb+b=5I*p)",
+              "fields": {
+                "TEXT": "Meow"
+              }
+            }
+          },
+          "DO": {
+            "block": {
+              "type": "camera_follow",
+              "id": "J%^-P(0q(wU:xc5Ohmjv",
+              "fields": {
+                "MESH_VAR": {
+                  "id": "ufv_Lvx58^-g.B#vF*#="
+                }
+              },
+              "inputs": {
+                "RADIUS": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "!zT{1Z4sKBUj#,*tQFl:",
+                    "fields": {
+                      "NUM": 7
+                    }
+                  }
+                }
+              },
+              "next": {
+                "block": {
+                  "type": "say",
+                  "id": "aX_(^PO0rm_fh00@%`Xv",
+                  "fields": {
+                    "MESH_VAR": {
+                      "id": "ufv_Lvx58^-g.B#vF*#="
+                    },
+                    "MODE": "ADD",
+                    "ASYNC": "START"
+                  },
+                  "inputs": {
+                    "TEXT": {
+                      "shadow": {
+                        "type": "text",
+                        "id": ".EO6g(^m+IlIQz(exaft",
+                        "fields": {
+                          "TEXT": "Meow!Meow!"
+                        }
+                      }
+                    },
+                    "DURATION": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "/YIZeHYQ$hC^?|:=P8eM",
+                        "fields": {
+                          "NUM": 3
+                        }
+                      }
+                    },
+                    "TEXT_COLOR": {
+                      "shadow": {
+                        "type": "colour",
+                        "id": "VI)_0u$I}S^DE5$AAGVm",
+                        "fields": {
+                          "COLOR": "#000000"
+                        }
+                      }
+                    },
+                    "BACKGROUND_COLOR": {
+                      "shadow": {
+                        "type": "colour",
+                        "id": ":Teb[,T|qd)st?WXiFPE",
+                        "fields": {
+                          "COLOR": "#ffffff"
+                        }
+                      }
+                    },
+                    "ALPHA": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "X^+?0.F(f!v-tfKsCZ;}",
+                        "fields": {
+                          "NUM": 1
+                        }
+                      }
+                    },
+                    "SIZE": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "hCL6@AC#$7HP0R9?lI}r",
+                        "fields": {
+                          "NUM": 20
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "start",
+        "id": "Z(-{~(:.2J-IO1ZQCFct",
+        "x": 10,
+        "y": 1201,
+        "inputs": {
+          "DO": {
+            "block": {
+              "type": "create_capsule",
+              "id": "Z/Sr.Sdy~F07X6=+u}r.",
+              "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" has_do=\"false\"></mutation>",
+              "fields": {
+                "ID_VAR": {
+                  "id": "zK+vPG?ZdWD9x;E]kSq="
+                }
+              },
+              "inputs": {
+                "COLOR": {
+                  "shadow": {
+                    "type": "colour",
+                    "id": "U;/^uj|:^e:C3~azw-~@",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "COLOR": "#dab9c0"
+                    }
+                  }
+                },
+                "DIAMETER": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "wK*f@Ok}1jzHuoEObO:-",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 1
+                    }
+                  }
+                },
+                "HEIGHT": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "]3ay%:m[pM;nLuG6;^(@",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 2
+                    }
+                  }
+                },
+                "X": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": ")^ACE2U!*p~O3~Fn63=c",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 6.3
+                    }
+                  }
+                },
+                "Y": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "-csqP9Tcw6L?P}/Y;iZ/",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 4.1
+                    }
+                  }
+                },
+                "Z": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "+aCV@#.W5CQoI2zgXkhp",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 2
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "start",
+        "id": "tQv.Ep9_lYh?@[z,cC)8",
+        "x": 10,
+        "y": 990,
+        "inputs": {
+          "DO": {
+            "block": {
+              "type": "create_box",
+              "id": "t3XqIGgF5gDVQ4O^DZ$J",
+              "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" has_do=\"false\"></mutation>",
+              "fields": {
+                "ID_VAR": {
+                  "id": "7H~?SHnO(+f6Z:`]+rGN"
+                }
+              },
+              "inputs": {
+                "COLOR": {
+                  "shadow": {
+                    "type": "colour",
+                    "id": "FvPtYSZ|^/dt7J)`E!#M",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "COLOR": "#9aff44"
+                    }
+                  }
+                },
+                "WIDTH": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "kBXRwi,jJXP49yMDBC}u",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 1
+                    }
+                  }
+                },
+                "HEIGHT": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "]G~`.N5M`ll^CTCccaq7",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 1
+                    }
+                  }
+                },
+                "DEPTH": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "V[fOjtf{s#uF%!0=WJ*6",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 1
+                    }
+                  }
+                },
+                "X": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "kV8FSI4;xGepC@KJ%fQB",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 8.2
+                    }
+                  }
+                },
+                "Y": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "2*8ay7M@%|yZ,ubu3-tQ",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 5.4
+                    }
+                  }
+                },
+                "Z": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": ".PjT^jH,s/|`52{P/Hwi",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 1.7
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "start",
+        "id": "#uR8x-=HxjQ}D~YaK6Nn",
+        "x": 10,
+        "y": 779,
+        "inputs": {
+          "DO": {
+            "block": {
+              "type": "create_sphere",
+              "id": "M38TsjxT-.Y#ooZK9%B/",
+              "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" has_do=\"false\"></mutation>",
+              "fields": {
+                "ID_VAR": {
+                  "id": "FR-=?EsRyVkDnK|y:qb@"
+                }
+              },
+              "inputs": {
+                "COLOR": {
+                  "shadow": {
+                    "type": "colour",
+                    "id": "^Vlj#v:9)$IYhTUPxiov",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "COLOR": "#15dde5"
+                    }
+                  }
+                },
+                "DIAMETER_X": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "6=Cv3RG:.R9,8(f?i?2H",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 1
+                    }
+                  }
+                },
+                "DIAMETER_Y": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "C?7W%bB3-UUYSe1$$Z*s",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 1
+                    }
+                  }
+                },
+                "DIAMETER_Z": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "[c#aQFF8WwoSezpH8(Cr",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 1
+                    }
+                  }
+                },
+                "X": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "c+!PWs~tFhY|~?D5g8X;",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 9.3
+                    }
+                  }
+                },
+                "Y": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "+7(0^CU))9f3a4P+ChX[",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 5.7
+                    }
+                  }
+                },
+                "Z": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "}3vcUOZrTzIFMLSV9JXh",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 1.2
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "start",
+        "id": "[?P8PHcOkBY8/V(m#@{9",
+        "x": 10,
+        "y": 568,
+        "inputs": {
+          "DO": {
+            "block": {
+              "type": "create_cylinder",
+              "id": "=?06Z{X^/.FH)SqIo_30",
+              "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" has_do=\"false\"></mutation>",
+              "fields": {
+                "ID_VAR": {
+                  "id": "nkST2htx~sAexQ*=g_sI"
+                }
+              },
+              "inputs": {
+                "COLOR": {
+                  "shadow": {
+                    "type": "colour",
+                    "id": "NKt?_-k)1axDc8W@Z)!E",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "COLOR": "#5657ea"
+                    }
+                  }
+                },
+                "HEIGHT": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": ";,m.wcTBKt=EMn}r6~zh",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 1
+                    }
+                  }
+                },
+                "DIAMETER_TOP": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "fMLJmhR!QwJ=|xKxp+(c",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 1
+                    }
+                  }
+                },
+                "DIAMETER_BOTTOM": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "V7-0`G7]|ju+DW04,F5,",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 1
+                    }
+                  }
+                },
+                "TESSELLATIONS": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "`khXo0T(B|%Qp02YOYsp",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 24
+                    }
+                  }
+                },
+                "X": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "(8ehPCL{do8|)ywkVyvy",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 11
+                    }
+                  }
+                },
+                "Y": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "*JX^8*lmKOVV^D!:p/7W",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 5.6
+                    }
+                  }
+                },
+                "Z": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "OnC_E:S?;z3=7WsfZGQ?",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 0.9
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "start",
+        "id": "#8j[BgrR3eFNW+n}A114",
+        "x": 10,
+        "y": 289,
+        "inputs": {
+          "DO": {
+            "block": {
+              "type": "load_object",
+              "id": "A|gnOw0Kpt6?i(=,V)s/",
+              "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" has_do=\"true\"></mutation>",
+              "fields": {
+                "ID_VAR": {
+                  "id": "PmqcF00a1C9R=?P|0=@S"
+                },
+                "MODELS": "egg.glb"
+              },
+              "inputs": {
+                "COLOR": {
+                  "shadow": {
+                    "type": "colour",
+                    "id": "PIr1HAW|{i#K(,-(GpmA",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "COLOR": "#666600"
+                    }
+                  }
+                },
+                "SCALE": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "J;D5r+7$}*=H_zDEKCo|",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 0.3
+                    }
+                  }
+                },
+                "X": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "GKYX1omDQF7~@|(]uT(c",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 12.8
+                    }
+                  }
+                },
+                "Y": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "R/[qq{,1*?)X)PviS~^%",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 5.9
+                    }
+                  }
+                },
+                "Z": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "lSZZId,xnk%M/S_0`)3@",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 0.5
+                    }
+                  }
+                },
+                "DO": {
+                  "block": {
+                    "type": "rotate_to",
+                    "id": "5p./e=I-#c~H.[ja)D)F",
+                    "fields": {
+                      "MODEL": {
+                        "id": "PmqcF00a1C9R=?P|0=@S"
+                      }
+                    },
+                    "inputs": {
+                      "X": {
+                        "shadow": {
+                          "type": "math_number",
+                          "id": "w+PJzxc-o)R~WPCd*^~(",
+                          "fields": {
+                            "NUM": 52
+                          }
+                        }
+                      },
+                      "Y": {
+                        "shadow": {
+                          "type": "math_number",
+                          "id": "XZfgcdqO{T@)2(+}(t:C",
+                          "fields": {
+                            "NUM": 90.1
+                          }
+                        }
+                      },
+                      "Z": {
+                        "shadow": {
+                          "type": "math_number",
+                          "id": "5edw*DNEnk(2u;)SZ7;4",
+                          "fields": {
+                            "NUM": 0
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "start",
+        "id": "~nftri,!9`dOj:H[{1Y2",
+        "x": 10,
+        "y": 10,
+        "inputs": {
+          "DO": {
+            "block": {
+              "type": "load_object",
+              "id": "Aw1dBsWME-XeG1hPeMp{",
+              "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" has_do=\"true\"></mutation>",
+              "fields": {
+                "ID_VAR": {
+                  "id": "wgL|RCc+TSe7pL)]ARjB"
+                },
+                "MODELS": "Coin.glb"
+              },
+              "inputs": {
+                "COLOR": {
+                  "shadow": {
+                    "type": "colour",
+                    "id": "^47S!Qo:P$C;[m$[s*W+",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "COLOR": "#f4c542"
+                    }
+                  }
+                },
+                "SCALE": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "-;.{Da0tI=t3e6QXuc?u",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 1
+                    }
+                  }
+                },
+                "X": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "TP:XG%v;*RM0ty$HwW|o",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 15.6
+                    }
+                  }
+                },
+                "Y": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "Tj`.u}ko4cLpS$/ol-Wh",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 7.1
+                    }
+                  }
+                },
+                "Z": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "QU+-+hyPUvU0axO=_xYC",
+                    "deletable": false,
+                    "movable": false,
+                    "fields": {
+                      "NUM": 0.5
+                    }
+                  }
+                },
+                "DO": {
+                  "block": {
+                    "type": "rotate_to",
+                    "id": "mWMGMu];Wc=2EW0(_UJ[",
+                    "fields": {
+                      "MODEL": {
+                        "id": "wgL|RCc+TSe7pL)]ARjB"
+                      }
+                    },
+                    "inputs": {
+                      "X": {
+                        "shadow": {
+                          "type": "math_number",
+                          "id": "{#aZx}8)]Q1P7-yZ~Q2C",
+                          "fields": {
+                            "NUM": -79.9
+                          }
+                        }
+                      },
+                      "Y": {
+                        "shadow": {
+                          "type": "math_number",
+                          "id": ":RMPKIw|DyWn@1V!{Rk5",
+                          "fields": {
+                            "NUM": -180
+                          }
+                        }
+                      },
+                      "Z": {
+                        "shadow": {
+                          "type": "math_number",
+                          "id": "At!P^s:!`^CeS6gUFJ*!",
+                          "fields": {
+                            "NUM": -145
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "on_event",
+        "id": "%tg*inO).,7V+R7R~b/8",
+        "x": 10,
+        "y": 4719,
+        "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" inline=\"false\"></mutation>",
+        "inputs": {
+          "EVENT_NAME": {
+            "shadow": {
+              "type": "text",
+              "id": "Mt,%T+`dy*A_$.Yk%I=4",
+              "fields": {
+                "TEXT": "parkourp"
+              }
+            }
+          },
+          "DO": {
+            "block": {
+              "type": "camera_follow",
+              "id": ")Vf;w+QfIOnLo_n73|$:",
+              "fields": {
+                "MESH_VAR": {
+                  "id": "JT3hk7WcijEsT31O|t%v"
+                }
+              },
+              "inputs": {
+                "RADIUS": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "W4OD^QDJO$Vee*e``DIc",
+                    "fields": {
+                      "NUM": 10
+                    }
+                  }
+                }
+              },
+              "next": {
+                "block": {
+                  "type": "say",
+                  "id": "EE~^1O3OFgSSHaKHj3pZ",
+                  "fields": {
+                    "MESH_VAR": {
+                      "id": "JT3hk7WcijEsT31O|t%v"
+                    },
+                    "MODE": "ADD",
+                    "ASYNC": "START"
+                  },
+                  "inputs": {
+                    "TEXT": {
+                      "shadow": {
+                        "type": "text",
+                        "id": "x2#fPhO{ZL?uRa$*S$F|",
+                        "fields": {
+                          "TEXT": "you did it this is the hardest achievment"
+                        }
+                      }
+                    },
+                    "DURATION": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": ")@9pq-wkZR4a#ZX/yxO$",
+                        "fields": {
+                          "NUM": 3
+                        }
+                      }
+                    },
+                    "TEXT_COLOR": {
+                      "shadow": {
+                        "type": "colour",
+                        "id": ".}-~S){iDkB^23hD!fa8",
+                        "fields": {
+                          "COLOR": "#000000"
+                        }
+                      }
+                    },
+                    "BACKGROUND_COLOR": {
+                      "shadow": {
+                        "type": "colour",
+                        "id": "G8c*@$:.]$f;y)8I:F!}",
+                        "fields": {
+                          "COLOR": "#ffffff"
+                        }
+                      }
+                    },
+                    "ALPHA": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "([zS^DM}.8Z@YXZpI1Uv",
+                        "fields": {
+                          "NUM": 1
+                        }
+                      }
+                    },
+                    "SIZE": {
+                      "shadow": {
+                        "type": "math_number",
+                        "id": "fN,,c0skuQ)kZz3F%kF?",
+                        "fields": {
+                          "NUM": 20
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "when_touches",
+        "id": "Vw/-?XbX(*4),ue*UL/n",
+        "x": 10,
+        "y": 4253,
+        "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" inline=\"false\"></mutation>",
+        "fields": {
+          "MODEL_VAR": {
+            "id": "f=8($HYZoE:IjT|U8x8J"
+          },
+          "TRIGGER": "OnIntersectionEnterTrigger",
+          "OTHER_MODEL_VAR": {
+            "id": "wgL|RCc+TSe7pL)]ARjB"
+          }
+        },
+        "inputs": {
+          "DO": {
+            "block": {
+              "type": "broadcast_event",
+              "id": "CC.:$Bab-#J+z88;j)+G",
+              "inputs": {
+                "EVENT_NAME": {
+                  "shadow": {
+                    "type": "text",
+                    "id": ".vT.a.jsV^T$T?dt7,${",
+                    "fields": {
+                      "TEXT": "parkourp"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "variables": [
+    {
+      "name": "player",
+      "id": "f=8($HYZoE:IjT|U8x8J"
+    },
+    {
+      "name": "jumping",
+      "id": "DetuuxWKd*Q_?Jr-Sz*k"
+    },
+    {
+      "name": "floor",
+      "id": "OY|9=m}caNHyJ?q}9Q(/"
+    },
+    {
+      "name": "wall",
+      "id": "wGHXG/L6,_IF?!n`LNh1"
+    },
+    {
+      "name": "wall2",
+      "id": "IsxH-rsY:XCp.T})[H@{"
+    },
+    {
+      "name": "wall3",
+      "id": "usqd~zQJe{3+nu+3`(ak"
+    },
+    {
+      "name": "sofaback",
+      "id": "C-KKu)D3{M*0~p|7NI}u"
+    },
+    {
+      "name": "sofabase",
+      "id": "sY6V=PO)VSUv^MfXXecJ"
+    },
+    {
+      "name": "arm2",
+      "id": "cvR!tY:yi`]Ydid4LdDb"
+    },
+    {
+      "name": "lampbase",
+      "id": "!Cpw6fm?0GR)6f$^fj9y"
+    },
+    {
+      "name": "lampstand",
+      "id": "zajp7W},#zh-I6~Ea21,"
+    },
+    {
+      "name": "lampshade",
+      "id": "b*?w$oS*j#Y7za}WOmZW"
+    },
+    {
+      "name": "tabletop",
+      "id": "|#SyK!9E^,vxoJ,]swA3"
+    },
+    {
+      "name": "tablebase",
+      "id": "Ysl-HDy(txp/CbABgDS|"
+    },
+    {
+      "name": "tablestand",
+      "id": "DZ?Kjna}66(eB6JID5B!"
+    },
+    {
+      "name": "star",
+      "id": "|rTP7I`lWn^Tk/[dmlXl"
+    },
+    {
+      "name": "heart",
+      "id": "W^j~}v}8FT[Rqf(4I`fe"
+    },
+    {
+      "name": "shelf",
+      "id": "msOWnf.64/BXjUK_RbV4"
+    },
+    {
+      "name": "book1",
+      "id": "h_SJ@AdOox?xDv|o}1P8"
+    },
+    {
+      "name": "book2",
+      "id": "%3Eb!MzjL*9G3[:0z~GI"
+    },
+    {
+      "name": "book3",
+      "id": "=K=8ku@TL_kbp/xOk5p}"
+    },
+    {
+      "name": "poster",
+      "id": "ufv_Lvx58^-g.B#vF*#="
+    },
+    {
+      "name": "arm1",
+      "id": "?I0?8;:-[?_PT3j@LAYf"
+    },
+    {
+      "name": "character1",
+      "id": "JT3hk7WcijEsT31O|t%v"
+    },
+    {
+      "name": "diamond",
+      "id": "6FMdvov6U.|/+/N]A#AI"
+    },
+    {
+      "name": "cylinder2",
+      "id": "OjJNtV1XEtt[Aj1){Un/"
+    },
+    {
+      "name": "character2",
+      "id": "e?j{RmJ5qW:L8%g-|s{}"
+    },
+    {
+      "name": "sphere1",
+      "id": "z6H.T_sPlCtQ5GHn1Zn*"
+    },
+    {
+      "name": "cylinder3",
+      "id": "}MVdqq@fh-L,C7k|#}jz"
+    },
+    {
+      "name": "coin",
+      "id": "eVsaM4S}p1`,CCaXTx_8"
+    },
+    {
+      "name": "object3",
+      "id": "#|AE)!gT$,oY{zbFq6q~"
+    },
+    {
+      "name": "object1",
+      "id": "Dhn1p%uJg-lHQUs97FXl"
+    },
+    {
+      "name": "capsule1",
+      "id": "zK+vPG?ZdWD9x;E]kSq="
+    },
+    {
+      "name": "box1",
+      "id": "7H~?SHnO(+f6Z:`]+rGN"
+    },
+    {
+      "name": "sphere2",
+      "id": "FR-=?EsRyVkDnK|y:qb@"
+    },
+    {
+      "name": "cylinder4",
+      "id": "nkST2htx~sAexQ*=g_sI"
+    },
+    {
+      "name": "object5",
+      "id": "PmqcF00a1C9R=?P|0=@S"
+    },
+    {
+      "name": "object6",
+      "id": "wgL|RCc+TSe7pL)]ARjB"
+    }
+  ]
+}

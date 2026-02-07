@@ -1,0 +1,598 @@
+{
+  "blocks": {
+    "languageVersion": 0,
+    "blocks": [
+      {
+        "type": "start",
+        "id": "hP1(8=@A.+kG[L4(yPaZ",
+        "x": 10,
+        "y": 10,
+        "inputs": {
+          "DO": {
+            "block": {
+              "type": "set_sky_color",
+              "id": "LvX7C$m$;68`G_Qvq=pL",
+              "icons": {
+                "comment": {
+                  "text": "Try changing the\nsky color",
+                  "pinned": false,
+                  "height": 80,
+                  "width": 160
+                }
+              },
+              "inputs": {
+                "COLOR": {
+                  "shadow": {
+                    "type": "colour",
+                    "id": "Mlh8zzfY)p3!M2.q:a(8",
+                    "fields": {
+                      "COLOR": "#33ccff"
+                    }
+                  }
+                }
+              },
+              "next": {
+                "block": {
+                  "type": "create_ground",
+                  "id": "S%:d.e-l98E_Phu`CHx?",
+                  "icons": {
+                    "comment": {
+                      "text": "Try changing the ground colour",
+                      "pinned": false,
+                      "height": 80,
+                      "width": 160
+                    }
+                  },
+                  "inputs": {
+                    "COLOR": {
+                      "shadow": {
+                        "type": "colour",
+                        "id": "Pe/-b7d5B1Qr*:EvoPsA",
+                        "fields": {
+                          "COLOR": "#33ff33"
+                        }
+                      }
+                    }
+                  },
+                  "next": {
+                    "block": {
+                      "type": "load_model",
+                      "id": "2o89J+0r-Xnq2u1sipl{",
+                      "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" has_do=\"false\"></mutation>",
+                      "fields": {
+                        "ID_VAR": {
+                          "id": "H]1?IQv^=%_LL!pnT;:Y"
+                        },
+                        "MODELS": "Flock.glb"
+                      },
+                      "inputs": {
+                        "SCALE": {
+                          "shadow": {
+                            "type": "math_number",
+                            "id": "hhWjEU-5cINJTk20$t@0",
+                            "fields": {
+                              "NUM": 2.5
+                            }
+                          }
+                        },
+                        "X": {
+                          "shadow": {
+                            "type": "math_number",
+                            "id": "^y3KF?Nf`G*kLt*#*3I!",
+                            "fields": {
+                              "NUM": 0
+                            }
+                          }
+                        },
+                        "Y": {
+                          "shadow": {
+                            "type": "math_number",
+                            "id": "xR*X|u3g4R)d+t#I4cgJ",
+                            "fields": {
+                              "NUM": 0
+                            }
+                          }
+                        },
+                        "Z": {
+                          "shadow": {
+                            "type": "math_number",
+                            "id": "Hz$5!9ZQQ?%bL=R6YJu2",
+                            "fields": {
+                              "NUM": 0
+                            }
+                          }
+                        }
+                      },
+                      "next": {
+                        "block": {
+                          "type": "say",
+                          "id": "CRz+d%bg3:+[VqJ3~5q3",
+                          "fields": {
+                            "MESH_VAR": {
+                              "id": "H]1?IQv^=%_LL!pnT;:Y"
+                            },
+                            "MODE": "ADD",
+                            "ASYNC": "START"
+                          },
+                          "inputs": {
+                            "TEXT": {
+                              "shadow": {
+                                "type": "text",
+                                "id": "{g!7Ho+ozS2k{[{#hT-s",
+                                "fields": {
+                                  "TEXT": "🌈 Hello💜"
+                                }
+                              }
+                            },
+                            "DURATION": {
+                              "shadow": {
+                                "type": "math_number",
+                                "id": "osdL%BKE!p`##*sgw:Ot",
+                                "fields": {
+                                  "NUM": 3
+                                }
+                              }
+                            },
+                            "TEXT_COLOR": {
+                              "shadow": {
+                                "type": "colour",
+                                "id": "7$[L.@I4tzj]%O8,xa!-",
+                                "fields": {
+                                  "COLOR": "#330099"
+                                }
+                              }
+                            },
+                            "BACKGROUND_COLOR": {
+                              "shadow": {
+                                "type": "colour",
+                                "id": "p2,fu7bX8AyXSP^n09$i",
+                                "fields": {
+                                  "COLOR": "#ccffff"
+                                }
+                              }
+                            },
+                            "ALPHA": {
+                              "shadow": {
+                                "type": "math_number",
+                                "id": "1zL$|UWff`Z^Z#|:W6sP",
+                                "fields": {
+                                  "NUM": 1
+                                }
+                              }
+                            },
+                            "SIZE": {
+                              "shadow": {
+                                "type": "math_number",
+                                "id": "TJIH]*,~b;,k,!L_j,1G",
+                                "fields": {
+                                  "NUM": 20
+                                }
+                              }
+                            }
+                          },
+                          "next": {
+                            "block": {
+                              "type": "play_animation",
+                              "id": "el)l_+p04rg:io{s:Y/T",
+                              "fields": {
+                                "ANIMATION_NAME": "Wave",
+                                "MODEL": {
+                                  "id": "H]1?IQv^=%_LL!pnT;:Y"
+                                }
+                              },
+                              "next": {
+                                "block": {
+                                  "type": "say",
+                                  "id": "=nP|-S{4mBj-iTGS_1xT",
+                                  "fields": {
+                                    "MESH_VAR": {
+                                      "id": "H]1?IQv^=%_LL!pnT;:Y"
+                                    },
+                                    "MODE": "REPLACE",
+                                    "ASYNC": "START"
+                                  },
+                                  "inputs": {
+                                    "TEXT": {
+                                      "shadow": {
+                                        "type": "text",
+                                        "id": ":M`8+`)7#N%1c`Vioc%U",
+                                        "fields": {
+                                          "TEXT": "👆🏼👆👆🏾 Click or tap me!"
+                                        }
+                                      }
+                                    },
+                                    "DURATION": {
+                                      "shadow": {
+                                        "type": "math_number",
+                                        "id": "osCzr|`3LwN2^3=XkK)p",
+                                        "fields": {
+                                          "NUM": 0
+                                        }
+                                      }
+                                    },
+                                    "TEXT_COLOR": {
+                                      "shadow": {
+                                        "type": "colour",
+                                        "id": "FK1O8_bI[#wViP.T|%`Q",
+                                        "fields": {
+                                          "COLOR": "#330099"
+                                        }
+                                      }
+                                    },
+                                    "BACKGROUND_COLOR": {
+                                      "shadow": {
+                                        "type": "colour",
+                                        "id": "kJXj;he`Vn7/6=u{V(y3",
+                                        "fields": {
+                                          "COLOR": "#ccffff"
+                                        }
+                                      }
+                                    },
+                                    "ALPHA": {
+                                      "shadow": {
+                                        "type": "math_number",
+                                        "id": "txrX(XZhK!eRl/tik3TS",
+                                        "fields": {
+                                          "NUM": 1
+                                        }
+                                      }
+                                    },
+                                    "SIZE": {
+                                      "shadow": {
+                                        "type": "math_number",
+                                        "id": "=Hq;aX97j.rz/bt*#S4C",
+                                        "fields": {
+                                          "NUM": 20
+                                        }
+                                      }
+                                    }
+                                  },
+                                  "next": {
+                                    "block": {
+                                      "type": "play_animation",
+                                      "id": ":+}#,TkH}%2UqLHr:W%9",
+                                      "fields": {
+                                        "ANIMATION_NAME": "Walk",
+                                        "MODEL": {
+                                          "id": "H]1?IQv^=%_LL!pnT;:Y"
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "start",
+        "id": "~D}tXQlU1{M6S=%edJVA",
+        "x": 10,
+        "y": 1320,
+        "collapsed": true,
+        "inputs": {
+          "DO": {
+            "block": {
+              "type": "canvas_controls",
+              "id": "d,~@TGzN;5,zaSOUkj%R",
+              "fields": {
+                "CONTROLS": false
+              },
+              "next": {
+                "block": {
+                  "type": "button_controls",
+                  "id": "!7Ut_G~(,`(?/K?+Eo0k",
+                  "fields": {
+                    "CONTROL": "BOTH",
+                    "ENABLED": false
+                  },
+                  "inputs": {
+                    "COLOR": {
+                      "shadow": {
+                        "type": "colour",
+                        "id": "1)!e9e8=UG36Tg,$:luu",
+                        "fields": {
+                          "COLOR": "#ffffff"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "when_clicked",
+        "id": "/F1c1Tq9MwU|WLyfSr=T",
+        "x": 10,
+        "y": 602,
+        "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" inline=\"false\"></mutation>",
+        "fields": {
+          "MODEL_VAR": {
+            "id": "H]1?IQv^=%_LL!pnT;:Y"
+          },
+          "TRIGGER": "OnPickTrigger"
+        },
+        "inputs": {
+          "DO": {
+            "block": {
+              "type": "say",
+              "id": "odzkze@ooI:/4n%grdzp",
+              "icons": {
+                "comment": {
+                  "text": "Try the different\noptions",
+                  "pinned": false,
+                  "height": 80,
+                  "width": 160
+                }
+              },
+              "fields": {
+                "MESH_VAR": {
+                  "id": "H]1?IQv^=%_LL!pnT;:Y"
+                },
+                "MODE": "REPLACE",
+                "ASYNC": "START"
+              },
+              "inputs": {
+                "TEXT": {
+                  "shadow": {
+                    "type": "text",
+                    "id": "}NrTdQ)#NOJZA}V1zX?m",
+                    "fields": {
+                      "TEXT": "LOOK AT ME! 😀🚀 "
+                    }
+                  }
+                },
+                "DURATION": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "ZJ/c,o?aH4g78[!G{vT2",
+                    "fields": {
+                      "NUM": 2.5
+                    }
+                  }
+                },
+                "TEXT_COLOR": {
+                  "shadow": {
+                    "type": "colour",
+                    "id": ".KoxkDUpWX[g$6%ic0uL",
+                    "fields": {
+                      "COLOR": "#330099"
+                    }
+                  }
+                },
+                "BACKGROUND_COLOR": {
+                  "shadow": {
+                    "type": "colour",
+                    "id": "YFt=/dNwy0)f|IL`C{bt",
+                    "fields": {
+                      "COLOR": "#ccffff"
+                    }
+                  }
+                },
+                "ALPHA": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "sAKH-Ia:AObz2?!Le|P0",
+                    "fields": {
+                      "NUM": 1
+                    }
+                  }
+                },
+                "SIZE": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "oFZ#y$;C@YS8ftZ@%jc3",
+                    "fields": {
+                      "NUM": 20
+                    }
+                  }
+                }
+              },
+              "next": {
+                "block": {
+                  "type": "play_animation",
+                  "id": "b3{C.~5!c!rERc*4*/+E",
+                  "fields": {
+                    "ANIMATION_NAME": "Fly",
+                    "MODEL": {
+                      "id": "H]1?IQv^=%_LL!pnT;:Y"
+                    }
+                  },
+                  "next": {
+                    "block": {
+                      "type": "play_animation",
+                      "id": "r-(D#gXtZ,jE4t,qHbKC",
+                      "fields": {
+                        "ANIMATION_NAME": "Fly",
+                        "MODEL": {
+                          "id": "H]1?IQv^=%_LL!pnT;:Y"
+                        }
+                      },
+                      "next": {
+                        "block": {
+                          "type": "play_animation",
+                          "id": "=z!9e/}s1%-[AQqcX$ya",
+                          "fields": {
+                            "ANIMATION_NAME": "Fly",
+                            "MODEL": {
+                              "id": "H]1?IQv^=%_LL!pnT;:Y"
+                            }
+                          },
+                          "next": {
+                            "block": {
+                              "type": "switch_animation",
+                              "id": "sDhp/1}oenGay?t,H2wb",
+                              "icons": {
+                                "comment": {
+                                  "text": "Switch to an animation\nand keep playing it",
+                                  "pinned": false,
+                                  "height": 77.14285278320312,
+                                  "width": 185.71429443359375
+                                }
+                              },
+                              "fields": {
+                                "MODEL": {
+                                  "id": "H]1?IQv^=%_LL!pnT;:Y"
+                                },
+                                "ANIMATION_NAME": "Idle"
+                              },
+                              "next": {
+                                "block": {
+                                  "type": "set_sky_color",
+                                  "id": ".{rzv,:V={Q_.7UGr:%O",
+                                  "inputs": {
+                                    "COLOR": {
+                                      "shadow": {
+                                        "type": "colour",
+                                        "id": "t%x0#|Qxla0I]|=-%J;8",
+                                        "fields": {
+                                          "COLOR": "#000000"
+                                        }
+                                      }
+                                    }
+                                  },
+                                  "next": {
+                                    "block": {
+                                      "type": "create_ground",
+                                      "id": "4l-w5NYJ5hKBMUYG}}^A",
+                                      "inputs": {
+                                        "COLOR": {
+                                          "shadow": {
+                                            "type": "colour",
+                                            "id": "hkY?ywW=qn5$1+146::Y",
+                                            "fields": {
+                                              "COLOR": "#000000"
+                                            }
+                                          }
+                                        }
+                                      },
+                                      "next": {
+                                        "block": {
+                                          "type": "say",
+                                          "id": "d2_==}:nw=UnIC2FtFK)",
+                                          "fields": {
+                                            "MESH_VAR": {
+                                              "id": "H]1?IQv^=%_LL!pnT;:Y"
+                                            },
+                                            "MODE": "REPLACE",
+                                            "ASYNC": "START"
+                                          },
+                                          "inputs": {
+                                            "TEXT": {
+                                              "shadow": {
+                                                "type": "text",
+                                                "id": "KS?E~AaX3*of4~yJqyP1",
+                                                "fields": {
+                                                  "TEXT": "🎉 bye"
+                                                }
+                                              }
+                                            },
+                                            "DURATION": {
+                                              "shadow": {
+                                                "type": "math_number",
+                                                "id": "%hw.3$i#E=j?)cOc!RD|",
+                                                "fields": {
+                                                  "NUM": 3
+                                                }
+                                              }
+                                            },
+                                            "TEXT_COLOR": {
+                                              "shadow": {
+                                                "type": "colour",
+                                                "id": "A;:]1oLVz22buU%QW2+L",
+                                                "fields": {
+                                                  "COLOR": "#330099"
+                                                }
+                                              }
+                                            },
+                                            "BACKGROUND_COLOR": {
+                                              "shadow": {
+                                                "type": "colour",
+                                                "id": "FwJ@hIRA2KCm+G~#n/)3",
+                                                "fields": {
+                                                  "COLOR": "#ccffff"
+                                                }
+                                              }
+                                            },
+                                            "ALPHA": {
+                                              "shadow": {
+                                                "type": "math_number",
+                                                "id": "K{aCn_W6B_gTSEGymJ++",
+                                                "fields": {
+                                                  "NUM": 1
+                                                }
+                                              }
+                                            },
+                                            "SIZE": {
+                                              "shadow": {
+                                                "type": "math_number",
+                                                "id": "tstx:gAx$-u3pQ,qnG!j",
+                                                "fields": {
+                                                  "NUM": 20
+                                                }
+                                              }
+                                            }
+                                          },
+                                          "next": {
+                                            "block": {
+                                              "type": "play_animation",
+                                              "id": "E@U`4cn[c;3/2GPIiIdM",
+                                              "fields": {
+                                                "ANIMATION_NAME": "Wave",
+                                                "MODEL": {
+                                                  "id": "H]1?IQv^=%_LL!pnT;:Y"
+                                                }
+                                              },
+                                              "next": {
+                                                "block": {
+                                                  "type": "switch_animation",
+                                                  "id": "fUUM.0BR`LvQ=fu+V}#~",
+                                                  "fields": {
+                                                    "MODEL": {
+                                                      "id": "H]1?IQv^=%_LL!pnT;:Y"
+                                                    },
+                                                    "ANIMATION_NAME": "Idle"
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "variables": [
+    {
+      "name": "bird",
+      "id": "H]1?IQv^=%_LL!pnT;:Y"
+    }
+  ]
+}
